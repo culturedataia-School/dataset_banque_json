@@ -1,0 +1,2102 @@
+[
+  {
+    "CustomerID": "CUST0001",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0002",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0003",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1971
+  },
+  {
+    "CustomerID": "CUST0004",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0005",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0006",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0007",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0008",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0009",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0010",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0011",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0012",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0013",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0014",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0015",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1983
+  },
+  {
+    "CustomerID": "CUST0016",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0017",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0018",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0019",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0020",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 2000
+  },
+  {
+    "CustomerID": "CUST0021",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0022",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0023",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1999
+  },
+  {
+    "CustomerID": "CUST0024",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0025",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0026",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0027",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1999
+  },
+  {
+    "CustomerID": "CUST0028",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0029",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1971
+  },
+  {
+    "CustomerID": "CUST0030",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0031",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0032",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0033",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0034",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0035",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0036",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0037",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0038",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0039",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1966
+  },
+  {
+    "CustomerID": "CUST0040",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0041",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1987
+  },
+  {
+    "CustomerID": "CUST0042",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1999
+  },
+  {
+    "CustomerID": "CUST0043",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0044",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0045",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1982
+  },
+  {
+    "CustomerID": "CUST0046",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0047",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0048",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1983
+  },
+  {
+    "CustomerID": "CUST0049",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0050",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1993
+  },
+  {
+    "CustomerID": "CUST0051",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0052",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0053",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0054",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0055",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0056",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0057",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1966
+  },
+  {
+    "CustomerID": "CUST0058",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1987
+  },
+  {
+    "CustomerID": "CUST0059",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0060",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1966
+  },
+  {
+    "CustomerID": "CUST0061",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0062",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0063",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0064",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0065",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0066",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0067",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0068",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0069",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1989
+  },
+  {
+    "CustomerID": "CUST0070",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0071",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0072",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1963
+  },
+  {
+    "CustomerID": "CUST0073",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0074",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0075",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0076",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0077",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0078",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0079",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0080",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1999
+  },
+  {
+    "CustomerID": "CUST0081",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0082",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1987
+  },
+  {
+    "CustomerID": "CUST0083",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1978
+  },
+  {
+    "CustomerID": "CUST0084",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0085",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0086",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0087",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0088",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0089",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0090",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1976
+  },
+  {
+    "CustomerID": "CUST0091",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1962
+  },
+  {
+    "CustomerID": "CUST0092",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0093",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0094",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0095",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1993
+  },
+  {
+    "CustomerID": "CUST0096",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1983
+  },
+  {
+    "CustomerID": "CUST0097",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0098",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0099",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0100",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0101",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1966
+  },
+  {
+    "CustomerID": "CUST0102",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1993
+  },
+  {
+    "CustomerID": "CUST0103",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1990
+  },
+  {
+    "CustomerID": "CUST0104",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0105",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0106",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0107",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0108",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0109",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0110",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0111",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0112",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0113",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0114",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0115",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0116",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0117",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1976
+  },
+  {
+    "CustomerID": "CUST0118",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0119",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0120",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0121",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0122",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0123",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0124",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0125",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0126",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0127",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1993
+  },
+  {
+    "CustomerID": "CUST0128",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1990
+  },
+  {
+    "CustomerID": "CUST0129",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0130",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1989
+  },
+  {
+    "CustomerID": "CUST0131",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0132",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0133",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0134",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0135",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1971
+  },
+  {
+    "CustomerID": "CUST0136",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0137",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0138",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0139",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1987
+  },
+  {
+    "CustomerID": "CUST0140",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0141",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1978
+  },
+  {
+    "CustomerID": "CUST0142",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0143",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0144",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0145",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0146",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0147",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0148",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0149",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0150",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0151",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0152",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0153",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0154",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0155",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1978
+  },
+  {
+    "CustomerID": "CUST0156",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1990
+  },
+  {
+    "CustomerID": "CUST0157",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0158",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0159",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0160",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1962
+  },
+  {
+    "CustomerID": "CUST0161",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0162",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0163",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0164",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0165",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0166",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0167",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1978
+  },
+  {
+    "CustomerID": "CUST0168",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1962
+  },
+  {
+    "CustomerID": "CUST0169",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1976
+  },
+  {
+    "CustomerID": "CUST0170",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0171",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0172",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0173",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0174",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0175",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0176",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1982
+  },
+  {
+    "CustomerID": "CUST0177",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0178",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0179",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0180",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0181",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0182",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1993
+  },
+  {
+    "CustomerID": "CUST0183",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 2003
+  },
+  {
+    "CustomerID": "CUST0184",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0185",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0186",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1983
+  },
+  {
+    "CustomerID": "CUST0187",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0188",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0189",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1969
+  },
+  {
+    "CustomerID": "CUST0190",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0191",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1971
+  },
+  {
+    "CustomerID": "CUST0192",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0193",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1982
+  },
+  {
+    "CustomerID": "CUST0194",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0195",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0196",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0197",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0198",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0199",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0200",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0201",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0202",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0203",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0204",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0205",
+    "FirstName": "David",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1989
+  },
+  {
+    "CustomerID": "CUST0206",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0207",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0208",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0209",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0210",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0211",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0212",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0213",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0214",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0215",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0216",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0217",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0218",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 2002
+  },
+  {
+    "CustomerID": "CUST0219",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1967
+  },
+  {
+    "CustomerID": "CUST0220",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 2000
+  },
+  {
+    "CustomerID": "CUST0221",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1990
+  },
+  {
+    "CustomerID": "CUST0222",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0223",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0224",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0225",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 2004
+  },
+  {
+    "CustomerID": "CUST0226",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0227",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1984
+  },
+  {
+    "CustomerID": "CUST0228",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1963
+  },
+  {
+    "CustomerID": "CUST0229",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0230",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0231",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0232",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1986
+  },
+  {
+    "CustomerID": "CUST0233",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0234",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0235",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0236",
+    "FirstName": "Amina",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0237",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1973
+  },
+  {
+    "CustomerID": "CUST0238",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0239",
+    "FirstName": "David",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0240",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1969
+  },
+  {
+    "CustomerID": "CUST0241",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0242",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0243",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0244",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1975
+  },
+  {
+    "CustomerID": "CUST0245",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1960
+  },
+  {
+    "CustomerID": "CUST0246",
+    "FirstName": "Sarah",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0247",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1999
+  },
+  {
+    "CustomerID": "CUST0248",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Accra",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0249",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 2000
+  },
+  {
+    "CustomerID": "CUST0250",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0251",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0252",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0253",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0254",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1997
+  },
+  {
+    "CustomerID": "CUST0255",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0256",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1992
+  },
+  {
+    "CustomerID": "CUST0257",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0258",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1982
+  },
+  {
+    "CustomerID": "CUST0259",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1989
+  },
+  {
+    "CustomerID": "CUST0260",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0261",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1982
+  },
+  {
+    "CustomerID": "CUST0262",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1974
+  },
+  {
+    "CustomerID": "CUST0263",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Lomé",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0264",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1963
+  },
+  {
+    "CustomerID": "CUST0265",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0266",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1987
+  },
+  {
+    "CustomerID": "CUST0267",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0268",
+    "FirstName": "Koffi",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1990
+  },
+  {
+    "CustomerID": "CUST0269",
+    "FirstName": "Sarah",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0270",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0271",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1991
+  },
+  {
+    "CustomerID": "CUST0272",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Accra",
+    "BirthYear": 1971
+  },
+  {
+    "CustomerID": "CUST0273",
+    "FirstName": "Jean",
+    "LastName": "Mensah",
+    "City": "Paris",
+    "BirthYear": 1996
+  },
+  {
+    "CustomerID": "CUST0274",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0275",
+    "FirstName": "Koffi",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0276",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1963
+  },
+  {
+    "CustomerID": "CUST0277",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1972
+  },
+  {
+    "CustomerID": "CUST0278",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1980
+  },
+  {
+    "CustomerID": "CUST0279",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1981
+  },
+  {
+    "CustomerID": "CUST0280",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1968
+  },
+  {
+    "CustomerID": "CUST0281",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Abidjan",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0282",
+    "FirstName": "David",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1964
+  },
+  {
+    "CustomerID": "CUST0283",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1963
+  },
+  {
+    "CustomerID": "CUST0284",
+    "FirstName": "Koffi",
+    "LastName": "Doe",
+    "City": "Abidjan",
+    "BirthYear": 1985
+  },
+  {
+    "CustomerID": "CUST0285",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1994
+  },
+  {
+    "CustomerID": "CUST0286",
+    "FirstName": "Amina",
+    "LastName": "Mensah",
+    "City": "Lomé",
+    "BirthYear": 1988
+  },
+  {
+    "CustomerID": "CUST0287",
+    "FirstName": "Amina",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0288",
+    "FirstName": "Jean",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1977
+  },
+  {
+    "CustomerID": "CUST0289",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1995
+  },
+  {
+    "CustomerID": "CUST0290",
+    "FirstName": "Jean",
+    "LastName": "Martin",
+    "City": "Lomé",
+    "BirthYear": 1965
+  },
+  {
+    "CustomerID": "CUST0291",
+    "FirstName": "Sarah",
+    "LastName": "Martin",
+    "City": "Paris",
+    "BirthYear": 1970
+  },
+  {
+    "CustomerID": "CUST0292",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Abidjan",
+    "BirthYear": 1961
+  },
+  {
+    "CustomerID": "CUST0293",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 2000
+  },
+  {
+    "CustomerID": "CUST0294",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0295",
+    "FirstName": "Jean",
+    "LastName": "Doe",
+    "City": "Accra",
+    "BirthYear": 2001
+  },
+  {
+    "CustomerID": "CUST0296",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Lomé",
+    "BirthYear": 1998
+  },
+  {
+    "CustomerID": "CUST0297",
+    "FirstName": "Koffi",
+    "LastName": "Smith",
+    "City": "Accra",
+    "BirthYear": 1989
+  },
+  {
+    "CustomerID": "CUST0298",
+    "FirstName": "David",
+    "LastName": "Mensah",
+    "City": "Abidjan",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0299",
+    "FirstName": "Sarah",
+    "LastName": "Doe",
+    "City": "Paris",
+    "BirthYear": 1979
+  },
+  {
+    "CustomerID": "CUST0300",
+    "FirstName": "Amina",
+    "LastName": "Smith",
+    "City": "Paris",
+    "BirthYear": 1969
+  }
+]

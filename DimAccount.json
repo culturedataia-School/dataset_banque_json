@@ -1,0 +1,3502 @@
+[
+  {
+    "AccountID": "ACC00001",
+    "CustomerID": "CUST0113",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-06-19"
+  },
+  {
+    "AccountID": "ACC00002",
+    "CustomerID": "CUST0171",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-01-22"
+  },
+  {
+    "AccountID": "ACC00003",
+    "CustomerID": "CUST0143",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-02-03"
+  },
+  {
+    "AccountID": "ACC00004",
+    "CustomerID": "CUST0191",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-04-16"
+  },
+  {
+    "AccountID": "ACC00005",
+    "CustomerID": "CUST0181",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-08-26"
+  },
+  {
+    "AccountID": "ACC00006",
+    "CustomerID": "CUST0290",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-08-20"
+  },
+  {
+    "AccountID": "ACC00007",
+    "CustomerID": "CUST0140",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-02-29"
+  },
+  {
+    "AccountID": "ACC00008",
+    "CustomerID": "CUST0189",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-03-17"
+  },
+  {
+    "AccountID": "ACC00009",
+    "CustomerID": "CUST0138",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-18"
+  },
+  {
+    "AccountID": "ACC00010",
+    "CustomerID": "CUST0033",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-06-24"
+  },
+  {
+    "AccountID": "ACC00011",
+    "CustomerID": "CUST0165",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-09-10"
+  },
+  {
+    "AccountID": "ACC00012",
+    "CustomerID": "CUST0191",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-06-14"
+  },
+  {
+    "AccountID": "ACC00013",
+    "CustomerID": "CUST0038",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-04-28"
+  },
+  {
+    "AccountID": "ACC00014",
+    "CustomerID": "CUST0257",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-07-09"
+  },
+  {
+    "AccountID": "ACC00015",
+    "CustomerID": "CUST0176",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-08-12"
+  },
+  {
+    "AccountID": "ACC00016",
+    "CustomerID": "CUST0059",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-09-12"
+  },
+  {
+    "AccountID": "ACC00017",
+    "CustomerID": "CUST0019",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-07-25"
+  },
+  {
+    "AccountID": "ACC00018",
+    "CustomerID": "CUST0052",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-06-15"
+  },
+  {
+    "AccountID": "ACC00019",
+    "CustomerID": "CUST0290",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-11-16"
+  },
+  {
+    "AccountID": "ACC00020",
+    "CustomerID": "CUST0188",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-07-30"
+  },
+  {
+    "AccountID": "ACC00021",
+    "CustomerID": "CUST0136",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-08-03"
+  },
+  {
+    "AccountID": "ACC00022",
+    "CustomerID": "CUST0248",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-06-10"
+  },
+  {
+    "AccountID": "ACC00023",
+    "CustomerID": "CUST0169",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-01-08"
+  },
+  {
+    "AccountID": "ACC00024",
+    "CustomerID": "CUST0025",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-11-29"
+  },
+  {
+    "AccountID": "ACC00025",
+    "CustomerID": "CUST0232",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-28"
+  },
+  {
+    "AccountID": "ACC00026",
+    "CustomerID": "CUST0018",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-07-31"
+  },
+  {
+    "AccountID": "ACC00027",
+    "CustomerID": "CUST0260",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-10-26"
+  },
+  {
+    "AccountID": "ACC00028",
+    "CustomerID": "CUST0066",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-12-02"
+  },
+  {
+    "AccountID": "ACC00029",
+    "CustomerID": "CUST0242",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-10-28"
+  },
+  {
+    "AccountID": "ACC00030",
+    "CustomerID": "CUST0052",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-07-13"
+  },
+  {
+    "AccountID": "ACC00031",
+    "CustomerID": "CUST0110",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-21"
+  },
+  {
+    "AccountID": "ACC00032",
+    "CustomerID": "CUST0081",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-01-20"
+  },
+  {
+    "AccountID": "ACC00033",
+    "CustomerID": "CUST0076",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-04-29"
+  },
+  {
+    "AccountID": "ACC00034",
+    "CustomerID": "CUST0127",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-07-26"
+  },
+  {
+    "AccountID": "ACC00035",
+    "CustomerID": "CUST0100",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-01-12"
+  },
+  {
+    "AccountID": "ACC00036",
+    "CustomerID": "CUST0131",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-03-19"
+  },
+  {
+    "AccountID": "ACC00037",
+    "CustomerID": "CUST0050",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-12-30"
+  },
+  {
+    "AccountID": "ACC00038",
+    "CustomerID": "CUST0173",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2023-02-06"
+  },
+  {
+    "AccountID": "ACC00039",
+    "CustomerID": "CUST0047",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-03-28"
+  },
+  {
+    "AccountID": "ACC00040",
+    "CustomerID": "CUST0149",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-08-20"
+  },
+  {
+    "AccountID": "ACC00041",
+    "CustomerID": "CUST0178",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-08-24"
+  },
+  {
+    "AccountID": "ACC00042",
+    "CustomerID": "CUST0200",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-06-25"
+  },
+  {
+    "AccountID": "ACC00043",
+    "CustomerID": "CUST0186",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-10-29"
+  },
+  {
+    "AccountID": "ACC00044",
+    "CustomerID": "CUST0084",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-11-02"
+  },
+  {
+    "AccountID": "ACC00045",
+    "CustomerID": "CUST0122",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-06-05"
+  },
+  {
+    "AccountID": "ACC00046",
+    "CustomerID": "CUST0032",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-01-06"
+  },
+  {
+    "AccountID": "ACC00047",
+    "CustomerID": "CUST0052",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-08-25"
+  },
+  {
+    "AccountID": "ACC00048",
+    "CustomerID": "CUST0134",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-07-14"
+  },
+  {
+    "AccountID": "ACC00049",
+    "CustomerID": "CUST0172",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-02-19"
+  },
+  {
+    "AccountID": "ACC00050",
+    "CustomerID": "CUST0298",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-02-19"
+  },
+  {
+    "AccountID": "ACC00051",
+    "CustomerID": "CUST0029",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-08"
+  },
+  {
+    "AccountID": "ACC00052",
+    "CustomerID": "CUST0105",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-04-08"
+  },
+  {
+    "AccountID": "ACC00053",
+    "CustomerID": "CUST0241",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-07-07"
+  },
+  {
+    "AccountID": "ACC00054",
+    "CustomerID": "CUST0084",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-02-05"
+  },
+  {
+    "AccountID": "ACC00055",
+    "CustomerID": "CUST0172",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-11-06"
+  },
+  {
+    "AccountID": "ACC00056",
+    "CustomerID": "CUST0254",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-04-13"
+  },
+  {
+    "AccountID": "ACC00057",
+    "CustomerID": "CUST0039",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-10-01"
+  },
+  {
+    "AccountID": "ACC00058",
+    "CustomerID": "CUST0271",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-05-20"
+  },
+  {
+    "AccountID": "ACC00059",
+    "CustomerID": "CUST0271",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2023-01-29"
+  },
+  {
+    "AccountID": "ACC00060",
+    "CustomerID": "CUST0077",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-02-04"
+  },
+  {
+    "AccountID": "ACC00061",
+    "CustomerID": "CUST0020",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-02-05"
+  },
+  {
+    "AccountID": "ACC00062",
+    "CustomerID": "CUST0236",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-10-21"
+  },
+  {
+    "AccountID": "ACC00063",
+    "CustomerID": "CUST0168",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-09-22"
+  },
+  {
+    "AccountID": "ACC00064",
+    "CustomerID": "CUST0129",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-03-24"
+  },
+  {
+    "AccountID": "ACC00065",
+    "CustomerID": "CUST0138",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-03-28"
+  },
+  {
+    "AccountID": "ACC00066",
+    "CustomerID": "CUST0123",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-03-14"
+  },
+  {
+    "AccountID": "ACC00067",
+    "CustomerID": "CUST0183",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-10-18"
+  },
+  {
+    "AccountID": "ACC00068",
+    "CustomerID": "CUST0300",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-12-19"
+  },
+  {
+    "AccountID": "ACC00069",
+    "CustomerID": "CUST0062",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-29"
+  },
+  {
+    "AccountID": "ACC00070",
+    "CustomerID": "CUST0168",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-07-25"
+  },
+  {
+    "AccountID": "ACC00071",
+    "CustomerID": "CUST0278",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-09-15"
+  },
+  {
+    "AccountID": "ACC00072",
+    "CustomerID": "CUST0103",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-23"
+  },
+  {
+    "AccountID": "ACC00073",
+    "CustomerID": "CUST0220",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2021-07-19"
+  },
+  {
+    "AccountID": "ACC00074",
+    "CustomerID": "CUST0227",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-06-30"
+  },
+  {
+    "AccountID": "ACC00075",
+    "CustomerID": "CUST0196",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-06-22"
+  },
+  {
+    "AccountID": "ACC00076",
+    "CustomerID": "CUST0226",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-23"
+  },
+  {
+    "AccountID": "ACC00077",
+    "CustomerID": "CUST0101",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-06-19"
+  },
+  {
+    "AccountID": "ACC00078",
+    "CustomerID": "CUST0150",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-03"
+  },
+  {
+    "AccountID": "ACC00079",
+    "CustomerID": "CUST0272",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-06-06"
+  },
+  {
+    "AccountID": "ACC00080",
+    "CustomerID": "CUST0167",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-10-23"
+  },
+  {
+    "AccountID": "ACC00081",
+    "CustomerID": "CUST0259",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-09-28"
+  },
+  {
+    "AccountID": "ACC00082",
+    "CustomerID": "CUST0297",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-03-06"
+  },
+  {
+    "AccountID": "ACC00083",
+    "CustomerID": "CUST0135",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-10-11"
+  },
+  {
+    "AccountID": "ACC00084",
+    "CustomerID": "CUST0273",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-08-22"
+  },
+  {
+    "AccountID": "ACC00085",
+    "CustomerID": "CUST0092",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2023-02-19"
+  },
+  {
+    "AccountID": "ACC00086",
+    "CustomerID": "CUST0158",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-05-30"
+  },
+  {
+    "AccountID": "ACC00087",
+    "CustomerID": "CUST0175",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-06"
+  },
+  {
+    "AccountID": "ACC00088",
+    "CustomerID": "CUST0206",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-08-12"
+  },
+  {
+    "AccountID": "ACC00089",
+    "CustomerID": "CUST0282",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-11-10"
+  },
+  {
+    "AccountID": "ACC00090",
+    "CustomerID": "CUST0072",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-09-29"
+  },
+  {
+    "AccountID": "ACC00091",
+    "CustomerID": "CUST0176",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-04-16"
+  },
+  {
+    "AccountID": "ACC00092",
+    "CustomerID": "CUST0236",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-05-18"
+  },
+  {
+    "AccountID": "ACC00093",
+    "CustomerID": "CUST0266",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-01-16"
+  },
+  {
+    "AccountID": "ACC00094",
+    "CustomerID": "CUST0053",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-12-22"
+  },
+  {
+    "AccountID": "ACC00095",
+    "CustomerID": "CUST0126",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-12-03"
+  },
+  {
+    "AccountID": "ACC00096",
+    "CustomerID": "CUST0003",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-12-28"
+  },
+  {
+    "AccountID": "ACC00097",
+    "CustomerID": "CUST0287",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2019-12-01"
+  },
+  {
+    "AccountID": "ACC00098",
+    "CustomerID": "CUST0206",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-05-15"
+  },
+  {
+    "AccountID": "ACC00099",
+    "CustomerID": "CUST0169",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-03-12"
+  },
+  {
+    "AccountID": "ACC00100",
+    "CustomerID": "CUST0129",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-10-14"
+  },
+  {
+    "AccountID": "ACC00101",
+    "CustomerID": "CUST0041",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-05-30"
+  },
+  {
+    "AccountID": "ACC00102",
+    "CustomerID": "CUST0055",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-02-14"
+  },
+  {
+    "AccountID": "ACC00103",
+    "CustomerID": "CUST0048",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-09-07"
+  },
+  {
+    "AccountID": "ACC00104",
+    "CustomerID": "CUST0180",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-09-22"
+  },
+  {
+    "AccountID": "ACC00105",
+    "CustomerID": "CUST0076",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-11-22"
+  },
+  {
+    "AccountID": "ACC00106",
+    "CustomerID": "CUST0275",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-06-08"
+  },
+  {
+    "AccountID": "ACC00107",
+    "CustomerID": "CUST0076",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-09-09"
+  },
+  {
+    "AccountID": "ACC00108",
+    "CustomerID": "CUST0278",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2015-08-28"
+  },
+  {
+    "AccountID": "ACC00109",
+    "CustomerID": "CUST0272",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-05-23"
+  },
+  {
+    "AccountID": "ACC00110",
+    "CustomerID": "CUST0293",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2023-03-06"
+  },
+  {
+    "AccountID": "ACC00111",
+    "CustomerID": "CUST0177",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-08-04"
+  },
+  {
+    "AccountID": "ACC00112",
+    "CustomerID": "CUST0240",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-07-21"
+  },
+  {
+    "AccountID": "ACC00113",
+    "CustomerID": "CUST0099",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-04-26"
+  },
+  {
+    "AccountID": "ACC00114",
+    "CustomerID": "CUST0145",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-07-02"
+  },
+  {
+    "AccountID": "ACC00115",
+    "CustomerID": "CUST0075",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-03-11"
+  },
+  {
+    "AccountID": "ACC00116",
+    "CustomerID": "CUST0206",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-03-15"
+  },
+  {
+    "AccountID": "ACC00117",
+    "CustomerID": "CUST0091",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-07-28"
+  },
+  {
+    "AccountID": "ACC00118",
+    "CustomerID": "CUST0068",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-04-16"
+  },
+  {
+    "AccountID": "ACC00119",
+    "CustomerID": "CUST0024",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2019-11-15"
+  },
+  {
+    "AccountID": "ACC00120",
+    "CustomerID": "CUST0159",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-12-25"
+  },
+  {
+    "AccountID": "ACC00121",
+    "CustomerID": "CUST0241",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-09-27"
+  },
+  {
+    "AccountID": "ACC00122",
+    "CustomerID": "CUST0126",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-01-21"
+  },
+  {
+    "AccountID": "ACC00123",
+    "CustomerID": "CUST0123",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-05-31"
+  },
+  {
+    "AccountID": "ACC00124",
+    "CustomerID": "CUST0156",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-04-24"
+  },
+  {
+    "AccountID": "ACC00125",
+    "CustomerID": "CUST0156",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-08-31"
+  },
+  {
+    "AccountID": "ACC00126",
+    "CustomerID": "CUST0136",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-10-25"
+  },
+  {
+    "AccountID": "ACC00127",
+    "CustomerID": "CUST0186",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-05-04"
+  },
+  {
+    "AccountID": "ACC00128",
+    "CustomerID": "CUST0272",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-09-22"
+  },
+  {
+    "AccountID": "ACC00129",
+    "CustomerID": "CUST0025",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-04-18"
+  },
+  {
+    "AccountID": "ACC00130",
+    "CustomerID": "CUST0163",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-05-28"
+  },
+  {
+    "AccountID": "ACC00131",
+    "CustomerID": "CUST0015",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-02-17"
+  },
+  {
+    "AccountID": "ACC00132",
+    "CustomerID": "CUST0279",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-07-01"
+  },
+  {
+    "AccountID": "ACC00133",
+    "CustomerID": "CUST0126",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2023-02-09"
+  },
+  {
+    "AccountID": "ACC00134",
+    "CustomerID": "CUST0291",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-06-13"
+  },
+  {
+    "AccountID": "ACC00135",
+    "CustomerID": "CUST0075",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-05-29"
+  },
+  {
+    "AccountID": "ACC00136",
+    "CustomerID": "CUST0042",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-12-01"
+  },
+  {
+    "AccountID": "ACC00137",
+    "CustomerID": "CUST0121",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2023-01-14"
+  },
+  {
+    "AccountID": "ACC00138",
+    "CustomerID": "CUST0165",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-09-04"
+  },
+  {
+    "AccountID": "ACC00139",
+    "CustomerID": "CUST0008",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-03-25"
+  },
+  {
+    "AccountID": "ACC00140",
+    "CustomerID": "CUST0098",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-03-14"
+  },
+  {
+    "AccountID": "ACC00141",
+    "CustomerID": "CUST0048",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-10-06"
+  },
+  {
+    "AccountID": "ACC00142",
+    "CustomerID": "CUST0050",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-09-24"
+  },
+  {
+    "AccountID": "ACC00143",
+    "CustomerID": "CUST0073",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-05-13"
+  },
+  {
+    "AccountID": "ACC00144",
+    "CustomerID": "CUST0154",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-02-07"
+  },
+  {
+    "AccountID": "ACC00145",
+    "CustomerID": "CUST0018",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-01-27"
+  },
+  {
+    "AccountID": "ACC00146",
+    "CustomerID": "CUST0046",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-09-18"
+  },
+  {
+    "AccountID": "ACC00147",
+    "CustomerID": "CUST0015",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-01-16"
+  },
+  {
+    "AccountID": "ACC00148",
+    "CustomerID": "CUST0091",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-04-24"
+  },
+  {
+    "AccountID": "ACC00149",
+    "CustomerID": "CUST0273",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-09-04"
+  },
+  {
+    "AccountID": "ACC00150",
+    "CustomerID": "CUST0025",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-11-24"
+  },
+  {
+    "AccountID": "ACC00151",
+    "CustomerID": "CUST0265",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-04-06"
+  },
+  {
+    "AccountID": "ACC00152",
+    "CustomerID": "CUST0003",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-08-31"
+  },
+  {
+    "AccountID": "ACC00153",
+    "CustomerID": "CUST0056",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-07-09"
+  },
+  {
+    "AccountID": "ACC00154",
+    "CustomerID": "CUST0295",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-10-15"
+  },
+  {
+    "AccountID": "ACC00155",
+    "CustomerID": "CUST0152",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-11-26"
+  },
+  {
+    "AccountID": "ACC00156",
+    "CustomerID": "CUST0009",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-05-28"
+  },
+  {
+    "AccountID": "ACC00157",
+    "CustomerID": "CUST0186",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-08-20"
+  },
+  {
+    "AccountID": "ACC00158",
+    "CustomerID": "CUST0104",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-06-04"
+  },
+  {
+    "AccountID": "ACC00159",
+    "CustomerID": "CUST0256",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2023-03-13"
+  },
+  {
+    "AccountID": "ACC00160",
+    "CustomerID": "CUST0262",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-04-29"
+  },
+  {
+    "AccountID": "ACC00161",
+    "CustomerID": "CUST0269",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-10-28"
+  },
+  {
+    "AccountID": "ACC00162",
+    "CustomerID": "CUST0269",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-13"
+  },
+  {
+    "AccountID": "ACC00163",
+    "CustomerID": "CUST0150",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-12-22"
+  },
+  {
+    "AccountID": "ACC00164",
+    "CustomerID": "CUST0231",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-05-16"
+  },
+  {
+    "AccountID": "ACC00165",
+    "CustomerID": "CUST0245",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-10-23"
+  },
+  {
+    "AccountID": "ACC00166",
+    "CustomerID": "CUST0188",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-05-11"
+  },
+  {
+    "AccountID": "ACC00167",
+    "CustomerID": "CUST0086",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-05-09"
+  },
+  {
+    "AccountID": "ACC00168",
+    "CustomerID": "CUST0156",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-12-24"
+  },
+  {
+    "AccountID": "ACC00169",
+    "CustomerID": "CUST0063",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-29"
+  },
+  {
+    "AccountID": "ACC00170",
+    "CustomerID": "CUST0226",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-04-27"
+  },
+  {
+    "AccountID": "ACC00171",
+    "CustomerID": "CUST0261",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-05-29"
+  },
+  {
+    "AccountID": "ACC00172",
+    "CustomerID": "CUST0280",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-09-23"
+  },
+  {
+    "AccountID": "ACC00173",
+    "CustomerID": "CUST0161",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-02-08"
+  },
+  {
+    "AccountID": "ACC00174",
+    "CustomerID": "CUST0265",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-02-04"
+  },
+  {
+    "AccountID": "ACC00175",
+    "CustomerID": "CUST0220",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2023-02-09"
+  },
+  {
+    "AccountID": "ACC00176",
+    "CustomerID": "CUST0160",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-08-11"
+  },
+  {
+    "AccountID": "ACC00177",
+    "CustomerID": "CUST0293",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-03-11"
+  },
+  {
+    "AccountID": "ACC00178",
+    "CustomerID": "CUST0043",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-11-10"
+  },
+  {
+    "AccountID": "ACC00179",
+    "CustomerID": "CUST0203",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-06-23"
+  },
+  {
+    "AccountID": "ACC00180",
+    "CustomerID": "CUST0280",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-04-02"
+  },
+  {
+    "AccountID": "ACC00181",
+    "CustomerID": "CUST0127",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-08-05"
+  },
+  {
+    "AccountID": "ACC00182",
+    "CustomerID": "CUST0294",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-25"
+  },
+  {
+    "AccountID": "ACC00183",
+    "CustomerID": "CUST0110",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-02-22"
+  },
+  {
+    "AccountID": "ACC00184",
+    "CustomerID": "CUST0261",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-11-24"
+  },
+  {
+    "AccountID": "ACC00185",
+    "CustomerID": "CUST0022",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-20"
+  },
+  {
+    "AccountID": "ACC00186",
+    "CustomerID": "CUST0085",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-12-31"
+  },
+  {
+    "AccountID": "ACC00187",
+    "CustomerID": "CUST0079",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-03-13"
+  },
+  {
+    "AccountID": "ACC00188",
+    "CustomerID": "CUST0045",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-06-27"
+  },
+  {
+    "AccountID": "ACC00189",
+    "CustomerID": "CUST0143",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-03-27"
+  },
+  {
+    "AccountID": "ACC00190",
+    "CustomerID": "CUST0006",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-07-27"
+  },
+  {
+    "AccountID": "ACC00191",
+    "CustomerID": "CUST0279",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-09-13"
+  },
+  {
+    "AccountID": "ACC00192",
+    "CustomerID": "CUST0109",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-08-05"
+  },
+  {
+    "AccountID": "ACC00193",
+    "CustomerID": "CUST0208",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-12-01"
+  },
+  {
+    "AccountID": "ACC00194",
+    "CustomerID": "CUST0057",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-02-25"
+  },
+  {
+    "AccountID": "ACC00195",
+    "CustomerID": "CUST0294",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2023-03-07"
+  },
+  {
+    "AccountID": "ACC00196",
+    "CustomerID": "CUST0259",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-01-07"
+  },
+  {
+    "AccountID": "ACC00197",
+    "CustomerID": "CUST0253",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-05-13"
+  },
+  {
+    "AccountID": "ACC00198",
+    "CustomerID": "CUST0143",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-11-10"
+  },
+  {
+    "AccountID": "ACC00199",
+    "CustomerID": "CUST0207",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-03-31"
+  },
+  {
+    "AccountID": "ACC00200",
+    "CustomerID": "CUST0259",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-08-23"
+  },
+  {
+    "AccountID": "ACC00201",
+    "CustomerID": "CUST0099",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2021-02-20"
+  },
+  {
+    "AccountID": "ACC00202",
+    "CustomerID": "CUST0132",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-06"
+  },
+  {
+    "AccountID": "ACC00203",
+    "CustomerID": "CUST0037",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-09-13"
+  },
+  {
+    "AccountID": "ACC00204",
+    "CustomerID": "CUST0190",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-04-12"
+  },
+  {
+    "AccountID": "ACC00205",
+    "CustomerID": "CUST0196",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-08-17"
+  },
+  {
+    "AccountID": "ACC00206",
+    "CustomerID": "CUST0132",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-06-05"
+  },
+  {
+    "AccountID": "ACC00207",
+    "CustomerID": "CUST0298",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-12-08"
+  },
+  {
+    "AccountID": "ACC00208",
+    "CustomerID": "CUST0034",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-08-30"
+  },
+  {
+    "AccountID": "ACC00209",
+    "CustomerID": "CUST0100",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-11-05"
+  },
+  {
+    "AccountID": "ACC00210",
+    "CustomerID": "CUST0129",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-07-10"
+  },
+  {
+    "AccountID": "ACC00211",
+    "CustomerID": "CUST0244",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-02-25"
+  },
+  {
+    "AccountID": "ACC00212",
+    "CustomerID": "CUST0169",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-02-15"
+  },
+  {
+    "AccountID": "ACC00213",
+    "CustomerID": "CUST0095",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-02-21"
+  },
+  {
+    "AccountID": "ACC00214",
+    "CustomerID": "CUST0042",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-03-16"
+  },
+  {
+    "AccountID": "ACC00215",
+    "CustomerID": "CUST0252",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2023-02-10"
+  },
+  {
+    "AccountID": "ACC00216",
+    "CustomerID": "CUST0055",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-11-09"
+  },
+  {
+    "AccountID": "ACC00217",
+    "CustomerID": "CUST0194",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-02-11"
+  },
+  {
+    "AccountID": "ACC00218",
+    "CustomerID": "CUST0168",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-07-12"
+  },
+  {
+    "AccountID": "ACC00219",
+    "CustomerID": "CUST0210",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-02-06"
+  },
+  {
+    "AccountID": "ACC00220",
+    "CustomerID": "CUST0157",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-08-04"
+  },
+  {
+    "AccountID": "ACC00221",
+    "CustomerID": "CUST0257",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-06-28"
+  },
+  {
+    "AccountID": "ACC00222",
+    "CustomerID": "CUST0030",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-07-12"
+  },
+  {
+    "AccountID": "ACC00223",
+    "CustomerID": "CUST0222",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-07-05"
+  },
+  {
+    "AccountID": "ACC00224",
+    "CustomerID": "CUST0168",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-06-19"
+  },
+  {
+    "AccountID": "ACC00225",
+    "CustomerID": "CUST0249",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-20"
+  },
+  {
+    "AccountID": "ACC00226",
+    "CustomerID": "CUST0032",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-10-02"
+  },
+  {
+    "AccountID": "ACC00227",
+    "CustomerID": "CUST0106",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-04-07"
+  },
+  {
+    "AccountID": "ACC00228",
+    "CustomerID": "CUST0119",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-01-29"
+  },
+  {
+    "AccountID": "ACC00229",
+    "CustomerID": "CUST0138",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-02-16"
+  },
+  {
+    "AccountID": "ACC00230",
+    "CustomerID": "CUST0064",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-03-22"
+  },
+  {
+    "AccountID": "ACC00231",
+    "CustomerID": "CUST0275",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-09-07"
+  },
+  {
+    "AccountID": "ACC00232",
+    "CustomerID": "CUST0186",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-09-11"
+  },
+  {
+    "AccountID": "ACC00233",
+    "CustomerID": "CUST0127",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-08-20"
+  },
+  {
+    "AccountID": "ACC00234",
+    "CustomerID": "CUST0059",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2023-02-26"
+  },
+  {
+    "AccountID": "ACC00235",
+    "CustomerID": "CUST0073",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-09-17"
+  },
+  {
+    "AccountID": "ACC00236",
+    "CustomerID": "CUST0166",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-05"
+  },
+  {
+    "AccountID": "ACC00237",
+    "CustomerID": "CUST0047",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-03-31"
+  },
+  {
+    "AccountID": "ACC00238",
+    "CustomerID": "CUST0068",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-25"
+  },
+  {
+    "AccountID": "ACC00239",
+    "CustomerID": "CUST0101",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-11-19"
+  },
+  {
+    "AccountID": "ACC00240",
+    "CustomerID": "CUST0177",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-06-17"
+  },
+  {
+    "AccountID": "ACC00241",
+    "CustomerID": "CUST0014",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-13"
+  },
+  {
+    "AccountID": "ACC00242",
+    "CustomerID": "CUST0075",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-11-06"
+  },
+  {
+    "AccountID": "ACC00243",
+    "CustomerID": "CUST0248",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-03-26"
+  },
+  {
+    "AccountID": "ACC00244",
+    "CustomerID": "CUST0174",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-03-28"
+  },
+  {
+    "AccountID": "ACC00245",
+    "CustomerID": "CUST0214",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-12-10"
+  },
+  {
+    "AccountID": "ACC00246",
+    "CustomerID": "CUST0045",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-08-18"
+  },
+  {
+    "AccountID": "ACC00247",
+    "CustomerID": "CUST0236",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-09-19"
+  },
+  {
+    "AccountID": "ACC00248",
+    "CustomerID": "CUST0044",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-01-04"
+  },
+  {
+    "AccountID": "ACC00249",
+    "CustomerID": "CUST0262",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-12-08"
+  },
+  {
+    "AccountID": "ACC00250",
+    "CustomerID": "CUST0047",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-09-18"
+  },
+  {
+    "AccountID": "ACC00251",
+    "CustomerID": "CUST0276",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-08-06"
+  },
+  {
+    "AccountID": "ACC00252",
+    "CustomerID": "CUST0020",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-08-30"
+  },
+  {
+    "AccountID": "ACC00253",
+    "CustomerID": "CUST0123",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-20"
+  },
+  {
+    "AccountID": "ACC00254",
+    "CustomerID": "CUST0027",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-10-11"
+  },
+  {
+    "AccountID": "ACC00255",
+    "CustomerID": "CUST0125",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-21"
+  },
+  {
+    "AccountID": "ACC00256",
+    "CustomerID": "CUST0067",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-05-13"
+  },
+  {
+    "AccountID": "ACC00257",
+    "CustomerID": "CUST0159",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-07-28"
+  },
+  {
+    "AccountID": "ACC00258",
+    "CustomerID": "CUST0246",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2021-09-30"
+  },
+  {
+    "AccountID": "ACC00259",
+    "CustomerID": "CUST0256",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-06-28"
+  },
+  {
+    "AccountID": "ACC00260",
+    "CustomerID": "CUST0162",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-11-25"
+  },
+  {
+    "AccountID": "ACC00261",
+    "CustomerID": "CUST0127",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-01"
+  },
+  {
+    "AccountID": "ACC00262",
+    "CustomerID": "CUST0154",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-12-14"
+  },
+  {
+    "AccountID": "ACC00263",
+    "CustomerID": "CUST0093",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-06-24"
+  },
+  {
+    "AccountID": "ACC00264",
+    "CustomerID": "CUST0047",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-07-01"
+  },
+  {
+    "AccountID": "ACC00265",
+    "CustomerID": "CUST0025",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-09-13"
+  },
+  {
+    "AccountID": "ACC00266",
+    "CustomerID": "CUST0161",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-08-02"
+  },
+  {
+    "AccountID": "ACC00267",
+    "CustomerID": "CUST0156",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-01-29"
+  },
+  {
+    "AccountID": "ACC00268",
+    "CustomerID": "CUST0069",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-08-16"
+  },
+  {
+    "AccountID": "ACC00269",
+    "CustomerID": "CUST0043",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-01-28"
+  },
+  {
+    "AccountID": "ACC00270",
+    "CustomerID": "CUST0202",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-03"
+  },
+  {
+    "AccountID": "ACC00271",
+    "CustomerID": "CUST0107",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-10-23"
+  },
+  {
+    "AccountID": "ACC00272",
+    "CustomerID": "CUST0238",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2019-08-16"
+  },
+  {
+    "AccountID": "ACC00273",
+    "CustomerID": "CUST0127",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-08-31"
+  },
+  {
+    "AccountID": "ACC00274",
+    "CustomerID": "CUST0021",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2021-03-26"
+  },
+  {
+    "AccountID": "ACC00275",
+    "CustomerID": "CUST0146",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-09-25"
+  },
+  {
+    "AccountID": "ACC00276",
+    "CustomerID": "CUST0183",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-06-28"
+  },
+  {
+    "AccountID": "ACC00277",
+    "CustomerID": "CUST0005",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-03-31"
+  },
+  {
+    "AccountID": "ACC00278",
+    "CustomerID": "CUST0192",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-12-07"
+  },
+  {
+    "AccountID": "ACC00279",
+    "CustomerID": "CUST0058",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-09-18"
+  },
+  {
+    "AccountID": "ACC00280",
+    "CustomerID": "CUST0008",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-02-26"
+  },
+  {
+    "AccountID": "ACC00281",
+    "CustomerID": "CUST0074",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-12-14"
+  },
+  {
+    "AccountID": "ACC00282",
+    "CustomerID": "CUST0259",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-06-23"
+  },
+  {
+    "AccountID": "ACC00283",
+    "CustomerID": "CUST0044",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-09-08"
+  },
+  {
+    "AccountID": "ACC00284",
+    "CustomerID": "CUST0242",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-04-23"
+  },
+  {
+    "AccountID": "ACC00285",
+    "CustomerID": "CUST0109",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-09-30"
+  },
+  {
+    "AccountID": "ACC00286",
+    "CustomerID": "CUST0298",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-03-28"
+  },
+  {
+    "AccountID": "ACC00287",
+    "CustomerID": "CUST0037",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-11-07"
+  },
+  {
+    "AccountID": "ACC00288",
+    "CustomerID": "CUST0152",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-10-20"
+  },
+  {
+    "AccountID": "ACC00289",
+    "CustomerID": "CUST0253",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-06-24"
+  },
+  {
+    "AccountID": "ACC00290",
+    "CustomerID": "CUST0010",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-07-31"
+  },
+  {
+    "AccountID": "ACC00291",
+    "CustomerID": "CUST0015",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-03-04"
+  },
+  {
+    "AccountID": "ACC00292",
+    "CustomerID": "CUST0270",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-19"
+  },
+  {
+    "AccountID": "ACC00293",
+    "CustomerID": "CUST0264",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-26"
+  },
+  {
+    "AccountID": "ACC00294",
+    "CustomerID": "CUST0116",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-09-27"
+  },
+  {
+    "AccountID": "ACC00295",
+    "CustomerID": "CUST0098",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-04-14"
+  },
+  {
+    "AccountID": "ACC00296",
+    "CustomerID": "CUST0213",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-03-20"
+  },
+  {
+    "AccountID": "ACC00297",
+    "CustomerID": "CUST0045",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-08-08"
+  },
+  {
+    "AccountID": "ACC00298",
+    "CustomerID": "CUST0214",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-05"
+  },
+  {
+    "AccountID": "ACC00299",
+    "CustomerID": "CUST0208",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-06-05"
+  },
+  {
+    "AccountID": "ACC00300",
+    "CustomerID": "CUST0023",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-05-21"
+  },
+  {
+    "AccountID": "ACC00301",
+    "CustomerID": "CUST0300",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-06-23"
+  },
+  {
+    "AccountID": "ACC00302",
+    "CustomerID": "CUST0081",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-05-21"
+  },
+  {
+    "AccountID": "ACC00303",
+    "CustomerID": "CUST0027",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-08"
+  },
+  {
+    "AccountID": "ACC00304",
+    "CustomerID": "CUST0004",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-06-30"
+  },
+  {
+    "AccountID": "ACC00305",
+    "CustomerID": "CUST0124",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-12-07"
+  },
+  {
+    "AccountID": "ACC00306",
+    "CustomerID": "CUST0216",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-06-08"
+  },
+  {
+    "AccountID": "ACC00307",
+    "CustomerID": "CUST0028",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2023-02-14"
+  },
+  {
+    "AccountID": "ACC00308",
+    "CustomerID": "CUST0041",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-09-03"
+  },
+  {
+    "AccountID": "ACC00309",
+    "CustomerID": "CUST0113",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-02-20"
+  },
+  {
+    "AccountID": "ACC00310",
+    "CustomerID": "CUST0035",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-01-29"
+  },
+  {
+    "AccountID": "ACC00311",
+    "CustomerID": "CUST0242",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-10-09"
+  },
+  {
+    "AccountID": "ACC00312",
+    "CustomerID": "CUST0235",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2023-01-07"
+  },
+  {
+    "AccountID": "ACC00313",
+    "CustomerID": "CUST0174",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-05-04"
+  },
+  {
+    "AccountID": "ACC00314",
+    "CustomerID": "CUST0048",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-12-15"
+  },
+  {
+    "AccountID": "ACC00315",
+    "CustomerID": "CUST0044",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-02-07"
+  },
+  {
+    "AccountID": "ACC00316",
+    "CustomerID": "CUST0262",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-11-29"
+  },
+  {
+    "AccountID": "ACC00317",
+    "CustomerID": "CUST0102",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-06-25"
+  },
+  {
+    "AccountID": "ACC00318",
+    "CustomerID": "CUST0086",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-12-12"
+  },
+  {
+    "AccountID": "ACC00319",
+    "CustomerID": "CUST0040",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-02-26"
+  },
+  {
+    "AccountID": "ACC00320",
+    "CustomerID": "CUST0223",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-08-23"
+  },
+  {
+    "AccountID": "ACC00321",
+    "CustomerID": "CUST0187",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-01-25"
+  },
+  {
+    "AccountID": "ACC00322",
+    "CustomerID": "CUST0101",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-03-30"
+  },
+  {
+    "AccountID": "ACC00323",
+    "CustomerID": "CUST0031",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-08-13"
+  },
+  {
+    "AccountID": "ACC00324",
+    "CustomerID": "CUST0210",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-12-28"
+  },
+  {
+    "AccountID": "ACC00325",
+    "CustomerID": "CUST0256",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-03-30"
+  },
+  {
+    "AccountID": "ACC00326",
+    "CustomerID": "CUST0178",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-02-24"
+  },
+  {
+    "AccountID": "ACC00327",
+    "CustomerID": "CUST0050",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-10-30"
+  },
+  {
+    "AccountID": "ACC00328",
+    "CustomerID": "CUST0056",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-07-15"
+  },
+  {
+    "AccountID": "ACC00329",
+    "CustomerID": "CUST0062",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-05-23"
+  },
+  {
+    "AccountID": "ACC00330",
+    "CustomerID": "CUST0095",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-12-23"
+  },
+  {
+    "AccountID": "ACC00331",
+    "CustomerID": "CUST0114",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-07-02"
+  },
+  {
+    "AccountID": "ACC00332",
+    "CustomerID": "CUST0025",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-01-19"
+  },
+  {
+    "AccountID": "ACC00333",
+    "CustomerID": "CUST0035",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-06-18"
+  },
+  {
+    "AccountID": "ACC00334",
+    "CustomerID": "CUST0138",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-18"
+  },
+  {
+    "AccountID": "ACC00335",
+    "CustomerID": "CUST0107",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-10-12"
+  },
+  {
+    "AccountID": "ACC00336",
+    "CustomerID": "CUST0034",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-01-22"
+  },
+  {
+    "AccountID": "ACC00337",
+    "CustomerID": "CUST0121",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-09-14"
+  },
+  {
+    "AccountID": "ACC00338",
+    "CustomerID": "CUST0120",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-05-16"
+  },
+  {
+    "AccountID": "ACC00339",
+    "CustomerID": "CUST0076",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2023-01-24"
+  },
+  {
+    "AccountID": "ACC00340",
+    "CustomerID": "CUST0163",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-03-03"
+  },
+  {
+    "AccountID": "ACC00341",
+    "CustomerID": "CUST0238",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-03-26"
+  },
+  {
+    "AccountID": "ACC00342",
+    "CustomerID": "CUST0188",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-07-28"
+  },
+  {
+    "AccountID": "ACC00343",
+    "CustomerID": "CUST0297",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-05-01"
+  },
+  {
+    "AccountID": "ACC00344",
+    "CustomerID": "CUST0194",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-12-29"
+  },
+  {
+    "AccountID": "ACC00345",
+    "CustomerID": "CUST0231",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-03-03"
+  },
+  {
+    "AccountID": "ACC00346",
+    "CustomerID": "CUST0072",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-08-02"
+  },
+  {
+    "AccountID": "ACC00347",
+    "CustomerID": "CUST0264",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-12-25"
+  },
+  {
+    "AccountID": "ACC00348",
+    "CustomerID": "CUST0012",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-07-20"
+  },
+  {
+    "AccountID": "ACC00349",
+    "CustomerID": "CUST0028",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2019-03-21"
+  },
+  {
+    "AccountID": "ACC00350",
+    "CustomerID": "CUST0143",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-03-18"
+  },
+  {
+    "AccountID": "ACC00351",
+    "CustomerID": "CUST0219",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-11-18"
+  },
+  {
+    "AccountID": "ACC00352",
+    "CustomerID": "CUST0115",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-05-10"
+  },
+  {
+    "AccountID": "ACC00353",
+    "CustomerID": "CUST0241",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2018-02-21"
+  },
+  {
+    "AccountID": "ACC00354",
+    "CustomerID": "CUST0012",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-02-03"
+  },
+  {
+    "AccountID": "ACC00355",
+    "CustomerID": "CUST0062",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-10-10"
+  },
+  {
+    "AccountID": "ACC00356",
+    "CustomerID": "CUST0169",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-01-16"
+  },
+  {
+    "AccountID": "ACC00357",
+    "CustomerID": "CUST0248",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-10-12"
+  },
+  {
+    "AccountID": "ACC00358",
+    "CustomerID": "CUST0017",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-08-01"
+  },
+  {
+    "AccountID": "ACC00359",
+    "CustomerID": "CUST0269",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-01-16"
+  },
+  {
+    "AccountID": "ACC00360",
+    "CustomerID": "CUST0108",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-10-31"
+  },
+  {
+    "AccountID": "ACC00361",
+    "CustomerID": "CUST0085",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-03-12"
+  },
+  {
+    "AccountID": "ACC00362",
+    "CustomerID": "CUST0262",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2018-05-26"
+  },
+  {
+    "AccountID": "ACC00363",
+    "CustomerID": "CUST0252",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-01-09"
+  },
+  {
+    "AccountID": "ACC00364",
+    "CustomerID": "CUST0259",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-10-21"
+  },
+  {
+    "AccountID": "ACC00365",
+    "CustomerID": "CUST0136",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2022-11-20"
+  },
+  {
+    "AccountID": "ACC00366",
+    "CustomerID": "CUST0233",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-03-01"
+  },
+  {
+    "AccountID": "ACC00367",
+    "CustomerID": "CUST0060",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-04-25"
+  },
+  {
+    "AccountID": "ACC00368",
+    "CustomerID": "CUST0129",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-04-29"
+  },
+  {
+    "AccountID": "ACC00369",
+    "CustomerID": "CUST0102",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-06-23"
+  },
+  {
+    "AccountID": "ACC00370",
+    "CustomerID": "CUST0083",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-04-06"
+  },
+  {
+    "AccountID": "ACC00371",
+    "CustomerID": "CUST0131",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2015-06-06"
+  },
+  {
+    "AccountID": "ACC00372",
+    "CustomerID": "CUST0183",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-03-11"
+  },
+  {
+    "AccountID": "ACC00373",
+    "CustomerID": "CUST0215",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-01-27"
+  },
+  {
+    "AccountID": "ACC00374",
+    "CustomerID": "CUST0277",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-06-03"
+  },
+  {
+    "AccountID": "ACC00375",
+    "CustomerID": "CUST0242",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2023-02-04"
+  },
+  {
+    "AccountID": "ACC00376",
+    "CustomerID": "CUST0066",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-02-09"
+  },
+  {
+    "AccountID": "ACC00377",
+    "CustomerID": "CUST0055",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-02-16"
+  },
+  {
+    "AccountID": "ACC00378",
+    "CustomerID": "CUST0038",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2023-02-16"
+  },
+  {
+    "AccountID": "ACC00379",
+    "CustomerID": "CUST0271",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-08-13"
+  },
+  {
+    "AccountID": "ACC00380",
+    "CustomerID": "CUST0012",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-17"
+  },
+  {
+    "AccountID": "ACC00381",
+    "CustomerID": "CUST0018",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-09-08"
+  },
+  {
+    "AccountID": "ACC00382",
+    "CustomerID": "CUST0287",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-04-19"
+  },
+  {
+    "AccountID": "ACC00383",
+    "CustomerID": "CUST0155",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-04-29"
+  },
+  {
+    "AccountID": "ACC00384",
+    "CustomerID": "CUST0063",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-07-08"
+  },
+  {
+    "AccountID": "ACC00385",
+    "CustomerID": "CUST0011",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-02-03"
+  },
+  {
+    "AccountID": "ACC00386",
+    "CustomerID": "CUST0043",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-06-26"
+  },
+  {
+    "AccountID": "ACC00387",
+    "CustomerID": "CUST0034",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-06-04"
+  },
+  {
+    "AccountID": "ACC00388",
+    "CustomerID": "CUST0119",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-01-20"
+  },
+  {
+    "AccountID": "ACC00389",
+    "CustomerID": "CUST0071",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-04-24"
+  },
+  {
+    "AccountID": "ACC00390",
+    "CustomerID": "CUST0209",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-10-29"
+  },
+  {
+    "AccountID": "ACC00391",
+    "CustomerID": "CUST0252",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-02-02"
+  },
+  {
+    "AccountID": "ACC00392",
+    "CustomerID": "CUST0073",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-06-29"
+  },
+  {
+    "AccountID": "ACC00393",
+    "CustomerID": "CUST0013",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-06-15"
+  },
+  {
+    "AccountID": "ACC00394",
+    "CustomerID": "CUST0141",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-04-15"
+  },
+  {
+    "AccountID": "ACC00395",
+    "CustomerID": "CUST0216",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-07-25"
+  },
+  {
+    "AccountID": "ACC00396",
+    "CustomerID": "CUST0033",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2018-05-31"
+  },
+  {
+    "AccountID": "ACC00397",
+    "CustomerID": "CUST0147",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2023-01-27"
+  },
+  {
+    "AccountID": "ACC00398",
+    "CustomerID": "CUST0055",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-06"
+  },
+  {
+    "AccountID": "ACC00399",
+    "CustomerID": "CUST0086",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-10-25"
+  },
+  {
+    "AccountID": "ACC00400",
+    "CustomerID": "CUST0024",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-11-09"
+  },
+  {
+    "AccountID": "ACC00401",
+    "CustomerID": "CUST0076",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-04-21"
+  },
+  {
+    "AccountID": "ACC00402",
+    "CustomerID": "CUST0135",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-11-22"
+  },
+  {
+    "AccountID": "ACC00403",
+    "CustomerID": "CUST0226",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-02-16"
+  },
+  {
+    "AccountID": "ACC00404",
+    "CustomerID": "CUST0021",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-02-20"
+  },
+  {
+    "AccountID": "ACC00405",
+    "CustomerID": "CUST0137",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-08-26"
+  },
+  {
+    "AccountID": "ACC00406",
+    "CustomerID": "CUST0130",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-12-16"
+  },
+  {
+    "AccountID": "ACC00407",
+    "CustomerID": "CUST0067",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-03-13"
+  },
+  {
+    "AccountID": "ACC00408",
+    "CustomerID": "CUST0100",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2018-05-23"
+  },
+  {
+    "AccountID": "ACC00409",
+    "CustomerID": "CUST0238",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-09-13"
+  },
+  {
+    "AccountID": "ACC00410",
+    "CustomerID": "CUST0171",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2016-06-21"
+  },
+  {
+    "AccountID": "ACC00411",
+    "CustomerID": "CUST0271",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-04-05"
+  },
+  {
+    "AccountID": "ACC00412",
+    "CustomerID": "CUST0201",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-04-16"
+  },
+  {
+    "AccountID": "ACC00413",
+    "CustomerID": "CUST0278",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-07-03"
+  },
+  {
+    "AccountID": "ACC00414",
+    "CustomerID": "CUST0210",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-01-07"
+  },
+  {
+    "AccountID": "ACC00415",
+    "CustomerID": "CUST0206",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2015-06-15"
+  },
+  {
+    "AccountID": "ACC00416",
+    "CustomerID": "CUST0259",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-04-22"
+  },
+  {
+    "AccountID": "ACC00417",
+    "CustomerID": "CUST0020",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-11-09"
+  },
+  {
+    "AccountID": "ACC00418",
+    "CustomerID": "CUST0131",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-04-24"
+  },
+  {
+    "AccountID": "ACC00419",
+    "CustomerID": "CUST0156",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-10-25"
+  },
+  {
+    "AccountID": "ACC00420",
+    "CustomerID": "CUST0046",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-03-17"
+  },
+  {
+    "AccountID": "ACC00421",
+    "CustomerID": "CUST0010",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-11-20"
+  },
+  {
+    "AccountID": "ACC00422",
+    "CustomerID": "CUST0035",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-25"
+  },
+  {
+    "AccountID": "ACC00423",
+    "CustomerID": "CUST0060",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-11-28"
+  },
+  {
+    "AccountID": "ACC00424",
+    "CustomerID": "CUST0112",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2016-06-11"
+  },
+  {
+    "AccountID": "ACC00425",
+    "CustomerID": "CUST0092",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-08-03"
+  },
+  {
+    "AccountID": "ACC00426",
+    "CustomerID": "CUST0110",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-10-05"
+  },
+  {
+    "AccountID": "ACC00427",
+    "CustomerID": "CUST0260",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-02-02"
+  },
+  {
+    "AccountID": "ACC00428",
+    "CustomerID": "CUST0169",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-11-23"
+  },
+  {
+    "AccountID": "ACC00429",
+    "CustomerID": "CUST0049",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-10-22"
+  },
+  {
+    "AccountID": "ACC00430",
+    "CustomerID": "CUST0248",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-12-30"
+  },
+  {
+    "AccountID": "ACC00431",
+    "CustomerID": "CUST0215",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2023-02-20"
+  },
+  {
+    "AccountID": "ACC00432",
+    "CustomerID": "CUST0220",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-06-16"
+  },
+  {
+    "AccountID": "ACC00433",
+    "CustomerID": "CUST0056",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2022-05-20"
+  },
+  {
+    "AccountID": "ACC00434",
+    "CustomerID": "CUST0139",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-07-04"
+  },
+  {
+    "AccountID": "ACC00435",
+    "CustomerID": "CUST0097",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-15"
+  },
+  {
+    "AccountID": "ACC00436",
+    "CustomerID": "CUST0018",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2017-07-22"
+  },
+  {
+    "AccountID": "ACC00437",
+    "CustomerID": "CUST0254",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-01-16"
+  },
+  {
+    "AccountID": "ACC00438",
+    "CustomerID": "CUST0216",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2017-07-04"
+  },
+  {
+    "AccountID": "ACC00439",
+    "CustomerID": "CUST0275",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2015-12-26"
+  },
+  {
+    "AccountID": "ACC00440",
+    "CustomerID": "CUST0234",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-06-01"
+  },
+  {
+    "AccountID": "ACC00441",
+    "CustomerID": "CUST0021",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-09-08"
+  },
+  {
+    "AccountID": "ACC00442",
+    "CustomerID": "CUST0046",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-04-13"
+  },
+  {
+    "AccountID": "ACC00443",
+    "CustomerID": "CUST0087",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-06-17"
+  },
+  {
+    "AccountID": "ACC00444",
+    "CustomerID": "CUST0103",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2022-11-25"
+  },
+  {
+    "AccountID": "ACC00445",
+    "CustomerID": "CUST0056",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-04-12"
+  },
+  {
+    "AccountID": "ACC00446",
+    "CustomerID": "CUST0258",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2021-11-11"
+  },
+  {
+    "AccountID": "ACC00447",
+    "CustomerID": "CUST0086",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-01-16"
+  },
+  {
+    "AccountID": "ACC00448",
+    "CustomerID": "CUST0035",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-05-11"
+  },
+  {
+    "AccountID": "ACC00449",
+    "CustomerID": "CUST0018",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2017-08-18"
+  },
+  {
+    "AccountID": "ACC00450",
+    "CustomerID": "CUST0070",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2015-08-17"
+  },
+  {
+    "AccountID": "ACC00451",
+    "CustomerID": "CUST0004",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-01-28"
+  },
+  {
+    "AccountID": "ACC00452",
+    "CustomerID": "CUST0193",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-04-25"
+  },
+  {
+    "AccountID": "ACC00453",
+    "CustomerID": "CUST0257",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2018-06-27"
+  },
+  {
+    "AccountID": "ACC00454",
+    "CustomerID": "CUST0297",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2020-04-15"
+  },
+  {
+    "AccountID": "ACC00455",
+    "CustomerID": "CUST0068",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2022-04-27"
+  },
+  {
+    "AccountID": "ACC00456",
+    "CustomerID": "CUST0082",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-08-21"
+  },
+  {
+    "AccountID": "ACC00457",
+    "CustomerID": "CUST0281",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2019-10-15"
+  },
+  {
+    "AccountID": "ACC00458",
+    "CustomerID": "CUST0076",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-09-18"
+  },
+  {
+    "AccountID": "ACC00459",
+    "CustomerID": "CUST0006",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-08-10"
+  },
+  {
+    "AccountID": "ACC00460",
+    "CustomerID": "CUST0175",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-03-07"
+  },
+  {
+    "AccountID": "ACC00461",
+    "CustomerID": "CUST0015",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2015-12-10"
+  },
+  {
+    "AccountID": "ACC00462",
+    "CustomerID": "CUST0246",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2020-05-04"
+  },
+  {
+    "AccountID": "ACC00463",
+    "CustomerID": "CUST0090",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2023-03-07"
+  },
+  {
+    "AccountID": "ACC00464",
+    "CustomerID": "CUST0184",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2021-07-07"
+  },
+  {
+    "AccountID": "ACC00465",
+    "CustomerID": "CUST0100",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-05-26"
+  },
+  {
+    "AccountID": "ACC00466",
+    "CustomerID": "CUST0076",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-06-23"
+  },
+  {
+    "AccountID": "ACC00467",
+    "CustomerID": "CUST0240",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2020-05-19"
+  },
+  {
+    "AccountID": "ACC00468",
+    "CustomerID": "CUST0053",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2022-10-14"
+  },
+  {
+    "AccountID": "ACC00469",
+    "CustomerID": "CUST0268",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-04-21"
+  },
+  {
+    "AccountID": "ACC00470",
+    "CustomerID": "CUST0126",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2021-05-31"
+  },
+  {
+    "AccountID": "ACC00471",
+    "CustomerID": "CUST0154",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2020-12-27"
+  },
+  {
+    "AccountID": "ACC00472",
+    "CustomerID": "CUST0006",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-10-14"
+  },
+  {
+    "AccountID": "ACC00473",
+    "CustomerID": "CUST0097",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-07-06"
+  },
+  {
+    "AccountID": "ACC00474",
+    "CustomerID": "CUST0071",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-02-14"
+  },
+  {
+    "AccountID": "ACC00475",
+    "CustomerID": "CUST0131",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2016-11-19"
+  },
+  {
+    "AccountID": "ACC00476",
+    "CustomerID": "CUST0225",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2021-05-27"
+  },
+  {
+    "AccountID": "ACC00477",
+    "CustomerID": "CUST0217",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-12-16"
+  },
+  {
+    "AccountID": "ACC00478",
+    "CustomerID": "CUST0030",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-04-07"
+  },
+  {
+    "AccountID": "ACC00479",
+    "CustomerID": "CUST0281",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-09-12"
+  },
+  {
+    "AccountID": "ACC00480",
+    "CustomerID": "CUST0260",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2017-02-18"
+  },
+  {
+    "AccountID": "ACC00481",
+    "CustomerID": "CUST0260",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-11-12"
+  },
+  {
+    "AccountID": "ACC00482",
+    "CustomerID": "CUST0033",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2016-10-14"
+  },
+  {
+    "AccountID": "ACC00483",
+    "CustomerID": "CUST0185",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2021-01-02"
+  },
+  {
+    "AccountID": "ACC00484",
+    "CustomerID": "CUST0257",
+    "AccountType": "Loan",
+    "Status": "Dormant",
+    "OpeningDate": "2017-06-06"
+  },
+  {
+    "AccountID": "ACC00485",
+    "CustomerID": "CUST0221",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2015-11-11"
+  },
+  {
+    "AccountID": "ACC00486",
+    "CustomerID": "CUST0110",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2020-07-31"
+  },
+  {
+    "AccountID": "ACC00487",
+    "CustomerID": "CUST0061",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2016-09-28"
+  },
+  {
+    "AccountID": "ACC00488",
+    "CustomerID": "CUST0034",
+    "AccountType": "Checking",
+    "Status": "Dormant",
+    "OpeningDate": "2019-04-09"
+  },
+  {
+    "AccountID": "ACC00489",
+    "CustomerID": "CUST0091",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2021-02-19"
+  },
+  {
+    "AccountID": "ACC00490",
+    "CustomerID": "CUST0007",
+    "AccountType": "Savings",
+    "Status": "Dormant",
+    "OpeningDate": "2016-12-16"
+  },
+  {
+    "AccountID": "ACC00491",
+    "CustomerID": "CUST0177",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-11-02"
+  },
+  {
+    "AccountID": "ACC00492",
+    "CustomerID": "CUST0137",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2019-05-31"
+  },
+  {
+    "AccountID": "ACC00493",
+    "CustomerID": "CUST0223",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2019-08-22"
+  },
+  {
+    "AccountID": "ACC00494",
+    "CustomerID": "CUST0180",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2015-06-25"
+  },
+  {
+    "AccountID": "ACC00495",
+    "CustomerID": "CUST0269",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2017-08-22"
+  },
+  {
+    "AccountID": "ACC00496",
+    "CustomerID": "CUST0235",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-10-14"
+  },
+  {
+    "AccountID": "ACC00497",
+    "CustomerID": "CUST0277",
+    "AccountType": "Savings",
+    "Status": "Active",
+    "OpeningDate": "2022-06-19"
+  },
+  {
+    "AccountID": "ACC00498",
+    "CustomerID": "CUST0076",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2019-10-02"
+  },
+  {
+    "AccountID": "ACC00499",
+    "CustomerID": "CUST0254",
+    "AccountType": "Checking",
+    "Status": "Active",
+    "OpeningDate": "2018-09-24"
+  },
+  {
+    "AccountID": "ACC00500",
+    "CustomerID": "CUST0256",
+    "AccountType": "Loan",
+    "Status": "Active",
+    "OpeningDate": "2020-07-03"
+  }
+]

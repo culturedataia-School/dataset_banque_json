@@ -1,0 +1,8402 @@
+[
+  {
+    "TransactionID": "TRANS000001",
+    "AccountID": "ACC00485",
+    "DateID": 1719,
+    "Amount": -2150.66,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000002",
+    "AccountID": "ACC00023",
+    "DateID": 1743,
+    "Amount": 13673.5,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000003",
+    "AccountID": "ACC00355",
+    "DateID": 1822,
+    "Amount": 3603.03,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000004",
+    "AccountID": "ACC00076",
+    "DateID": 1229,
+    "Amount": 1293.11,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000005",
+    "AccountID": "ACC00377",
+    "DateID": 1061,
+    "Amount": 12273.68,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000006",
+    "AccountID": "ACC00318",
+    "DateID": 832,
+    "Amount": 7424.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000007",
+    "AccountID": "ACC00025",
+    "DateID": 51,
+    "Amount": 3617.23,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000008",
+    "AccountID": "ACC00359",
+    "DateID": 107,
+    "Amount": -184.97,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000009",
+    "AccountID": "ACC00095",
+    "DateID": 1823,
+    "Amount": 1993.34,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000010",
+    "AccountID": "ACC00452",
+    "DateID": 682,
+    "Amount": 8803.2,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000011",
+    "AccountID": "ACC00148",
+    "DateID": 804,
+    "Amount": 5246.25,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000012",
+    "AccountID": "ACC00060",
+    "DateID": 504,
+    "Amount": 2184.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000013",
+    "AccountID": "ACC00303",
+    "DateID": 1507,
+    "Amount": 3216.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000014",
+    "AccountID": "ACC00401",
+    "DateID": 1053,
+    "Amount": 1477.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000015",
+    "AccountID": "ACC00391",
+    "DateID": 363,
+    "Amount": 11384.47,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000016",
+    "AccountID": "ACC00273",
+    "DateID": 1122,
+    "Amount": 7838.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000017",
+    "AccountID": "ACC00325",
+    "DateID": 351,
+    "Amount": 1869.76,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000018",
+    "AccountID": "ACC00187",
+    "DateID": 684,
+    "Amount": 1432.84,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000019",
+    "AccountID": "ACC00062",
+    "DateID": 974,
+    "Amount": 2803.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000020",
+    "AccountID": "ACC00009",
+    "DateID": 1193,
+    "Amount": 2103.98,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000021",
+    "AccountID": "ACC00030",
+    "DateID": 1707,
+    "Amount": -1599.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000022",
+    "AccountID": "ACC00228",
+    "DateID": 372,
+    "Amount": -789.57,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000023",
+    "AccountID": "ACC00488",
+    "DateID": 1202,
+    "Amount": 2765.43,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000024",
+    "AccountID": "ACC00321",
+    "DateID": 1447,
+    "Amount": 5576.05,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000025",
+    "AccountID": "ACC00283",
+    "DateID": 101,
+    "Amount": 6241.5,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000026",
+    "AccountID": "ACC00212",
+    "DateID": 1044,
+    "Amount": 13030.76,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000027",
+    "AccountID": "ACC00042",
+    "DateID": 210,
+    "Amount": 4395.28,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000028",
+    "AccountID": "ACC00269",
+    "DateID": 675,
+    "Amount": 14442.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000029",
+    "AccountID": "ACC00481",
+    "DateID": 1339,
+    "Amount": 12447.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000030",
+    "AccountID": "ACC00119",
+    "DateID": 1805,
+    "Amount": 9454.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000031",
+    "AccountID": "ACC00251",
+    "DateID": 670,
+    "Amount": 14937.29,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000032",
+    "AccountID": "ACC00469",
+    "DateID": 1670,
+    "Amount": 9100.22,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000033",
+    "AccountID": "ACC00058",
+    "DateID": 1723,
+    "Amount": 13695.25,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000034",
+    "AccountID": "ACC00276",
+    "DateID": 1021,
+    "Amount": 12670.71,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000035",
+    "AccountID": "ACC00226",
+    "DateID": 443,
+    "Amount": 9758.67,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000036",
+    "AccountID": "ACC00086",
+    "DateID": 1415,
+    "Amount": 10641.92,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000037",
+    "AccountID": "ACC00136",
+    "DateID": 383,
+    "Amount": 11632.12,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000038",
+    "AccountID": "ACC00174",
+    "DateID": 629,
+    "Amount": 3409.23,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000039",
+    "AccountID": "ACC00451",
+    "DateID": 1297,
+    "Amount": 91.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000040",
+    "AccountID": "ACC00429",
+    "DateID": 1103,
+    "Amount": -2257.44,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000041",
+    "AccountID": "ACC00466",
+    "DateID": 731,
+    "Amount": 670.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000042",
+    "AccountID": "ACC00465",
+    "DateID": 748,
+    "Amount": 5814.49,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000043",
+    "AccountID": "ACC00417",
+    "DateID": 1699,
+    "Amount": 6689.85,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000044",
+    "AccountID": "ACC00255",
+    "DateID": 592,
+    "Amount": 14804.58,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000045",
+    "AccountID": "ACC00141",
+    "DateID": 999,
+    "Amount": 14443.62,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000046",
+    "AccountID": "ACC00382",
+    "DateID": 1084,
+    "Amount": 6402.19,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000047",
+    "AccountID": "ACC00427",
+    "DateID": 201,
+    "Amount": 11516.56,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000048",
+    "AccountID": "ACC00145",
+    "DateID": 484,
+    "Amount": 3473.87,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000049",
+    "AccountID": "ACC00300",
+    "DateID": 1610,
+    "Amount": 1673.46,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000050",
+    "AccountID": "ACC00390",
+    "DateID": 10,
+    "Amount": 6010.26,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000051",
+    "AccountID": "ACC00068",
+    "DateID": 282,
+    "Amount": 8983.9,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000052",
+    "AccountID": "ACC00193",
+    "DateID": 694,
+    "Amount": 12867.28,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000053",
+    "AccountID": "ACC00003",
+    "DateID": 699,
+    "Amount": 5344.93,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000054",
+    "AccountID": "ACC00147",
+    "DateID": 1275,
+    "Amount": 7874.05,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000055",
+    "AccountID": "ACC00056",
+    "DateID": 76,
+    "Amount": 5218.05,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000056",
+    "AccountID": "ACC00320",
+    "DateID": 569,
+    "Amount": 12125.71,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000057",
+    "AccountID": "ACC00494",
+    "DateID": 117,
+    "Amount": 1908.61,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000058",
+    "AccountID": "ACC00056",
+    "DateID": 653,
+    "Amount": 2804.72,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000059",
+    "AccountID": "ACC00495",
+    "DateID": 348,
+    "Amount": 14026.55,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000060",
+    "AccountID": "ACC00179",
+    "DateID": 1595,
+    "Amount": 14843.37,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000061",
+    "AccountID": "ACC00382",
+    "DateID": 1579,
+    "Amount": 9395.74,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000062",
+    "AccountID": "ACC00277",
+    "DateID": 542,
+    "Amount": 4868.93,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000063",
+    "AccountID": "ACC00363",
+    "DateID": 1196,
+    "Amount": 3229.39,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000064",
+    "AccountID": "ACC00384",
+    "DateID": 1352,
+    "Amount": -2686.28,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000065",
+    "AccountID": "ACC00431",
+    "DateID": 838,
+    "Amount": 3769.15,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000066",
+    "AccountID": "ACC00207",
+    "DateID": 859,
+    "Amount": 1485.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000067",
+    "AccountID": "ACC00143",
+    "DateID": 1738,
+    "Amount": 11013.61,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000068",
+    "AccountID": "ACC00011",
+    "DateID": 1570,
+    "Amount": 6738.64,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000069",
+    "AccountID": "ACC00105",
+    "DateID": 1098,
+    "Amount": 4552.17,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000070",
+    "AccountID": "ACC00300",
+    "DateID": 1684,
+    "Amount": -940.48,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000071",
+    "AccountID": "ACC00275",
+    "DateID": 236,
+    "Amount": 676.67,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000072",
+    "AccountID": "ACC00265",
+    "DateID": 176,
+    "Amount": 10904.98,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000073",
+    "AccountID": "ACC00309",
+    "DateID": 744,
+    "Amount": -2966.38,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000074",
+    "AccountID": "ACC00006",
+    "DateID": 29,
+    "Amount": 3722.56,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000075",
+    "AccountID": "ACC00356",
+    "DateID": 1377,
+    "Amount": 9036.47,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000076",
+    "AccountID": "ACC00159",
+    "DateID": 194,
+    "Amount": 2270.39,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000077",
+    "AccountID": "ACC00184",
+    "DateID": 398,
+    "Amount": 6303.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000078",
+    "AccountID": "ACC00274",
+    "DateID": 227,
+    "Amount": 10961.12,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000079",
+    "AccountID": "ACC00478",
+    "DateID": 179,
+    "Amount": 14802.8,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000080",
+    "AccountID": "ACC00465",
+    "DateID": 1522,
+    "Amount": 11574.26,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000081",
+    "AccountID": "ACC00166",
+    "DateID": 1008,
+    "Amount": 13053.13,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000082",
+    "AccountID": "ACC00396",
+    "DateID": 94,
+    "Amount": 630.83,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000083",
+    "AccountID": "ACC00479",
+    "DateID": 1048,
+    "Amount": 14986.56,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000084",
+    "AccountID": "ACC00281",
+    "DateID": 985,
+    "Amount": 14988.92,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000085",
+    "AccountID": "ACC00086",
+    "DateID": 1451,
+    "Amount": 5391.05,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000086",
+    "AccountID": "ACC00289",
+    "DateID": 1676,
+    "Amount": 7382.72,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000087",
+    "AccountID": "ACC00379",
+    "DateID": 1338,
+    "Amount": -1791.23,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000088",
+    "AccountID": "ACC00236",
+    "DateID": 592,
+    "Amount": 9162.17,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000089",
+    "AccountID": "ACC00461",
+    "DateID": 732,
+    "Amount": -1497.11,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000090",
+    "AccountID": "ACC00268",
+    "DateID": 220,
+    "Amount": 1114.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000091",
+    "AccountID": "ACC00286",
+    "DateID": 810,
+    "Amount": -2701.74,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000092",
+    "AccountID": "ACC00284",
+    "DateID": 645,
+    "Amount": 3782.12,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000093",
+    "AccountID": "ACC00186",
+    "DateID": 494,
+    "Amount": 3507.75,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000094",
+    "AccountID": "ACC00018",
+    "DateID": 1601,
+    "Amount": 3873.57,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000095",
+    "AccountID": "ACC00004",
+    "DateID": 242,
+    "Amount": 7002.4,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000096",
+    "AccountID": "ACC00458",
+    "DateID": 1822,
+    "Amount": 2113.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000097",
+    "AccountID": "ACC00037",
+    "DateID": 1062,
+    "Amount": 9699.11,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000098",
+    "AccountID": "ACC00189",
+    "DateID": 1194,
+    "Amount": -1260.88,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000099",
+    "AccountID": "ACC00488",
+    "DateID": 760,
+    "Amount": -984.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000100",
+    "AccountID": "ACC00104",
+    "DateID": 1759,
+    "Amount": 13039.79,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000101",
+    "AccountID": "ACC00289",
+    "DateID": 867,
+    "Amount": 375.34,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000102",
+    "AccountID": "ACC00425",
+    "DateID": 297,
+    "Amount": 377.21,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000103",
+    "AccountID": "ACC00093",
+    "DateID": 1094,
+    "Amount": 4204.77,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000104",
+    "AccountID": "ACC00196",
+    "DateID": 138,
+    "Amount": 14918.36,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000105",
+    "AccountID": "ACC00006",
+    "DateID": 154,
+    "Amount": 13985.89,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000106",
+    "AccountID": "ACC00099",
+    "DateID": 1154,
+    "Amount": -1269.75,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000107",
+    "AccountID": "ACC00108",
+    "DateID": 1392,
+    "Amount": 13447.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000108",
+    "AccountID": "ACC00011",
+    "DateID": 9,
+    "Amount": 11523.01,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000109",
+    "AccountID": "ACC00228",
+    "DateID": 1000,
+    "Amount": 10506.67,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000110",
+    "AccountID": "ACC00257",
+    "DateID": 1733,
+    "Amount": 3634.3,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000111",
+    "AccountID": "ACC00131",
+    "DateID": 754,
+    "Amount": 14379.8,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000112",
+    "AccountID": "ACC00398",
+    "DateID": 146,
+    "Amount": 2020.13,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000113",
+    "AccountID": "ACC00350",
+    "DateID": 1042,
+    "Amount": 6922.0,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000114",
+    "AccountID": "ACC00275",
+    "DateID": 126,
+    "Amount": 13456.98,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000115",
+    "AccountID": "ACC00018",
+    "DateID": 517,
+    "Amount": -2335.46,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000116",
+    "AccountID": "ACC00135",
+    "DateID": 653,
+    "Amount": 1908.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000117",
+    "AccountID": "ACC00377",
+    "DateID": 844,
+    "Amount": -2338.15,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000118",
+    "AccountID": "ACC00121",
+    "DateID": 63,
+    "Amount": 4710.29,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000119",
+    "AccountID": "ACC00199",
+    "DateID": 1460,
+    "Amount": 6820.98,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000120",
+    "AccountID": "ACC00025",
+    "DateID": 53,
+    "Amount": 11329.93,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000121",
+    "AccountID": "ACC00475",
+    "DateID": 1743,
+    "Amount": 4010.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000122",
+    "AccountID": "ACC00256",
+    "DateID": 1628,
+    "Amount": 10625.4,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000123",
+    "AccountID": "ACC00500",
+    "DateID": 1815,
+    "Amount": -1601.42,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000124",
+    "AccountID": "ACC00026",
+    "DateID": 1456,
+    "Amount": 8496.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000125",
+    "AccountID": "ACC00345",
+    "DateID": 639,
+    "Amount": 7694.56,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000126",
+    "AccountID": "ACC00288",
+    "DateID": 255,
+    "Amount": 4579.09,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000127",
+    "AccountID": "ACC00426",
+    "DateID": 556,
+    "Amount": 9932.51,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000128",
+    "AccountID": "ACC00298",
+    "DateID": 277,
+    "Amount": -1584.97,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000129",
+    "AccountID": "ACC00201",
+    "DateID": 78,
+    "Amount": -2606.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000130",
+    "AccountID": "ACC00172",
+    "DateID": 240,
+    "Amount": 17.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000131",
+    "AccountID": "ACC00351",
+    "DateID": 1189,
+    "Amount": 11445.45,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000132",
+    "AccountID": "ACC00057",
+    "DateID": 87,
+    "Amount": 3713.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000133",
+    "AccountID": "ACC00452",
+    "DateID": 1742,
+    "Amount": 4721.32,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000134",
+    "AccountID": "ACC00146",
+    "DateID": 689,
+    "Amount": 5300.02,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000135",
+    "AccountID": "ACC00373",
+    "DateID": 297,
+    "Amount": 11769.7,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000136",
+    "AccountID": "ACC00001",
+    "DateID": 13,
+    "Amount": 10897.46,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000137",
+    "AccountID": "ACC00251",
+    "DateID": 894,
+    "Amount": -2014.73,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000138",
+    "AccountID": "ACC00277",
+    "DateID": 1224,
+    "Amount": 14918.47,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000139",
+    "AccountID": "ACC00470",
+    "DateID": 1613,
+    "Amount": -2404.89,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000140",
+    "AccountID": "ACC00099",
+    "DateID": 1532,
+    "Amount": 3796.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000141",
+    "AccountID": "ACC00217",
+    "DateID": 1355,
+    "Amount": 5540.47,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000142",
+    "AccountID": "ACC00447",
+    "DateID": 453,
+    "Amount": -278.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000143",
+    "AccountID": "ACC00372",
+    "DateID": 162,
+    "Amount": 11625.76,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000144",
+    "AccountID": "ACC00478",
+    "DateID": 1425,
+    "Amount": -973.9,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000145",
+    "AccountID": "ACC00169",
+    "DateID": 1254,
+    "Amount": 5451.51,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000146",
+    "AccountID": "ACC00319",
+    "DateID": 1245,
+    "Amount": 841.72,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000147",
+    "AccountID": "ACC00482",
+    "DateID": 1693,
+    "Amount": 13603.66,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000148",
+    "AccountID": "ACC00288",
+    "DateID": 1371,
+    "Amount": 3951.07,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000149",
+    "AccountID": "ACC00263",
+    "DateID": 1587,
+    "Amount": -1587.28,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000150",
+    "AccountID": "ACC00325",
+    "DateID": 1035,
+    "Amount": -1926.54,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000151",
+    "AccountID": "ACC00295",
+    "DateID": 758,
+    "Amount": -591.08,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000152",
+    "AccountID": "ACC00411",
+    "DateID": 680,
+    "Amount": 7050.01,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000153",
+    "AccountID": "ACC00494",
+    "DateID": 983,
+    "Amount": 12350.77,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000154",
+    "AccountID": "ACC00200",
+    "DateID": 472,
+    "Amount": 10405.22,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000155",
+    "AccountID": "ACC00334",
+    "DateID": 1705,
+    "Amount": 11184.58,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000156",
+    "AccountID": "ACC00141",
+    "DateID": 1305,
+    "Amount": 3139.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000157",
+    "AccountID": "ACC00166",
+    "DateID": 806,
+    "Amount": 761.56,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000158",
+    "AccountID": "ACC00447",
+    "DateID": 409,
+    "Amount": 3346.17,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000159",
+    "AccountID": "ACC00234",
+    "DateID": 1204,
+    "Amount": 1829.93,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000160",
+    "AccountID": "ACC00226",
+    "DateID": 62,
+    "Amount": 3683.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000161",
+    "AccountID": "ACC00295",
+    "DateID": 1644,
+    "Amount": -1761.73,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000162",
+    "AccountID": "ACC00384",
+    "DateID": 1003,
+    "Amount": 8844.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000163",
+    "AccountID": "ACC00176",
+    "DateID": 534,
+    "Amount": 7472.34,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000164",
+    "AccountID": "ACC00291",
+    "DateID": 1401,
+    "Amount": 6979.31,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000165",
+    "AccountID": "ACC00333",
+    "DateID": 1383,
+    "Amount": 10587.47,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000166",
+    "AccountID": "ACC00378",
+    "DateID": 1107,
+    "Amount": 9323.69,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000167",
+    "AccountID": "ACC00338",
+    "DateID": 272,
+    "Amount": 8678.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000168",
+    "AccountID": "ACC00360",
+    "DateID": 1339,
+    "Amount": 5328.36,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000169",
+    "AccountID": "ACC00089",
+    "DateID": 36,
+    "Amount": 3080.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000170",
+    "AccountID": "ACC00289",
+    "DateID": 1620,
+    "Amount": 7688.46,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000171",
+    "AccountID": "ACC00396",
+    "DateID": 1712,
+    "Amount": -2137.79,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000172",
+    "AccountID": "ACC00255",
+    "DateID": 589,
+    "Amount": 9539.92,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000173",
+    "AccountID": "ACC00405",
+    "DateID": 1784,
+    "Amount": -1048.86,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000174",
+    "AccountID": "ACC00099",
+    "DateID": 1355,
+    "Amount": 4879.14,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000175",
+    "AccountID": "ACC00304",
+    "DateID": 1116,
+    "Amount": 13762.95,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000176",
+    "AccountID": "ACC00388",
+    "DateID": 509,
+    "Amount": 8216.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000177",
+    "AccountID": "ACC00074",
+    "DateID": 769,
+    "Amount": 4050.8,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000178",
+    "AccountID": "ACC00238",
+    "DateID": 1434,
+    "Amount": -2428.72,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000179",
+    "AccountID": "ACC00438",
+    "DateID": 407,
+    "Amount": 7215.3,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000180",
+    "AccountID": "ACC00254",
+    "DateID": 1267,
+    "Amount": 3061.81,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000181",
+    "AccountID": "ACC00090",
+    "DateID": 715,
+    "Amount": 14331.73,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000182",
+    "AccountID": "ACC00212",
+    "DateID": 809,
+    "Amount": -1231.07,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000183",
+    "AccountID": "ACC00061",
+    "DateID": 1579,
+    "Amount": 1690.03,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000184",
+    "AccountID": "ACC00089",
+    "DateID": 1000,
+    "Amount": 12504.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000185",
+    "AccountID": "ACC00405",
+    "DateID": 1762,
+    "Amount": 5594.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000186",
+    "AccountID": "ACC00289",
+    "DateID": 432,
+    "Amount": 14906.48,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000187",
+    "AccountID": "ACC00207",
+    "DateID": 1482,
+    "Amount": 9653.28,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000188",
+    "AccountID": "ACC00384",
+    "DateID": 51,
+    "Amount": 7414.53,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000189",
+    "AccountID": "ACC00084",
+    "DateID": 1077,
+    "Amount": 6266.4,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000190",
+    "AccountID": "ACC00102",
+    "DateID": 1728,
+    "Amount": -1427.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000191",
+    "AccountID": "ACC00470",
+    "DateID": 78,
+    "Amount": 2212.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000192",
+    "AccountID": "ACC00426",
+    "DateID": 1679,
+    "Amount": 7527.28,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000193",
+    "AccountID": "ACC00324",
+    "DateID": 1191,
+    "Amount": 4280.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000194",
+    "AccountID": "ACC00074",
+    "DateID": 1209,
+    "Amount": 254.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000195",
+    "AccountID": "ACC00023",
+    "DateID": 1630,
+    "Amount": -1657.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000196",
+    "AccountID": "ACC00212",
+    "DateID": 1336,
+    "Amount": 11128.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000197",
+    "AccountID": "ACC00009",
+    "DateID": 1455,
+    "Amount": 8784.97,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000198",
+    "AccountID": "ACC00026",
+    "DateID": 1402,
+    "Amount": 5261.21,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000199",
+    "AccountID": "ACC00276",
+    "DateID": 1310,
+    "Amount": 12056.5,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000200",
+    "AccountID": "ACC00046",
+    "DateID": 1293,
+    "Amount": 2072.86,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000201",
+    "AccountID": "ACC00374",
+    "DateID": 1605,
+    "Amount": -171.54,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000202",
+    "AccountID": "ACC00152",
+    "DateID": 238,
+    "Amount": 6696.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000203",
+    "AccountID": "ACC00364",
+    "DateID": 1458,
+    "Amount": 6486.3,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000204",
+    "AccountID": "ACC00436",
+    "DateID": 1064,
+    "Amount": 6073.33,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000205",
+    "AccountID": "ACC00006",
+    "DateID": 699,
+    "Amount": -2392.8,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000206",
+    "AccountID": "ACC00172",
+    "DateID": 673,
+    "Amount": 5821.85,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000207",
+    "AccountID": "ACC00455",
+    "DateID": 259,
+    "Amount": 7077.98,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000208",
+    "AccountID": "ACC00154",
+    "DateID": 10,
+    "Amount": 9735.64,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000209",
+    "AccountID": "ACC00444",
+    "DateID": 1205,
+    "Amount": -1262.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000210",
+    "AccountID": "ACC00373",
+    "DateID": 471,
+    "Amount": 10739.35,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000211",
+    "AccountID": "ACC00286",
+    "DateID": 1304,
+    "Amount": 5805.88,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000212",
+    "AccountID": "ACC00335",
+    "DateID": 1270,
+    "Amount": 7229.61,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000213",
+    "AccountID": "ACC00334",
+    "DateID": 245,
+    "Amount": 13664.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000214",
+    "AccountID": "ACC00319",
+    "DateID": 580,
+    "Amount": 13521.34,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000215",
+    "AccountID": "ACC00039",
+    "DateID": 587,
+    "Amount": -2264.3,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000216",
+    "AccountID": "ACC00222",
+    "DateID": 1102,
+    "Amount": 7483.64,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000217",
+    "AccountID": "ACC00419",
+    "DateID": 825,
+    "Amount": 6682.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000218",
+    "AccountID": "ACC00177",
+    "DateID": 14,
+    "Amount": 14518.11,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000219",
+    "AccountID": "ACC00176",
+    "DateID": 1140,
+    "Amount": 11749.43,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000220",
+    "AccountID": "ACC00309",
+    "DateID": 43,
+    "Amount": 10238.07,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000221",
+    "AccountID": "ACC00156",
+    "DateID": 1721,
+    "Amount": 14842.69,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000222",
+    "AccountID": "ACC00371",
+    "DateID": 464,
+    "Amount": 2532.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000223",
+    "AccountID": "ACC00147",
+    "DateID": 217,
+    "Amount": 1248.24,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000224",
+    "AccountID": "ACC00068",
+    "DateID": 1453,
+    "Amount": 8905.66,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000225",
+    "AccountID": "ACC00025",
+    "DateID": 1303,
+    "Amount": -383.16,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000226",
+    "AccountID": "ACC00008",
+    "DateID": 1536,
+    "Amount": 12480.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000227",
+    "AccountID": "ACC00410",
+    "DateID": 815,
+    "Amount": 7913.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000228",
+    "AccountID": "ACC00010",
+    "DateID": 888,
+    "Amount": 11291.18,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000229",
+    "AccountID": "ACC00280",
+    "DateID": 1729,
+    "Amount": 11105.97,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000230",
+    "AccountID": "ACC00474",
+    "DateID": 1490,
+    "Amount": 11619.36,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000231",
+    "AccountID": "ACC00363",
+    "DateID": 1445,
+    "Amount": -746.49,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000232",
+    "AccountID": "ACC00347",
+    "DateID": 504,
+    "Amount": 5224.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000233",
+    "AccountID": "ACC00312",
+    "DateID": 1777,
+    "Amount": 1876.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000234",
+    "AccountID": "ACC00197",
+    "DateID": 1312,
+    "Amount": 1426.23,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000235",
+    "AccountID": "ACC00180",
+    "DateID": 421,
+    "Amount": 14014.6,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000236",
+    "AccountID": "ACC00387",
+    "DateID": 556,
+    "Amount": 5715.92,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000237",
+    "AccountID": "ACC00203",
+    "DateID": 751,
+    "Amount": 12503.88,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000238",
+    "AccountID": "ACC00143",
+    "DateID": 467,
+    "Amount": -570.04,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000239",
+    "AccountID": "ACC00345",
+    "DateID": 1178,
+    "Amount": -1063.95,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000240",
+    "AccountID": "ACC00050",
+    "DateID": 1011,
+    "Amount": -2153.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000241",
+    "AccountID": "ACC00166",
+    "DateID": 575,
+    "Amount": 1665.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000242",
+    "AccountID": "ACC00260",
+    "DateID": 556,
+    "Amount": -384.29,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000243",
+    "AccountID": "ACC00444",
+    "DateID": 41,
+    "Amount": 1343.09,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000244",
+    "AccountID": "ACC00139",
+    "DateID": 1813,
+    "Amount": 1954.69,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000245",
+    "AccountID": "ACC00259",
+    "DateID": 1212,
+    "Amount": 12648.54,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000246",
+    "AccountID": "ACC00497",
+    "DateID": 377,
+    "Amount": -578.02,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000247",
+    "AccountID": "ACC00500",
+    "DateID": 102,
+    "Amount": 10388.92,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000248",
+    "AccountID": "ACC00024",
+    "DateID": 1077,
+    "Amount": 9123.76,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000249",
+    "AccountID": "ACC00146",
+    "DateID": 1227,
+    "Amount": 10451.28,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000250",
+    "AccountID": "ACC00038",
+    "DateID": 184,
+    "Amount": 3102.67,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000251",
+    "AccountID": "ACC00086",
+    "DateID": 663,
+    "Amount": 11011.25,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000252",
+    "AccountID": "ACC00275",
+    "DateID": 987,
+    "Amount": 6421.25,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000253",
+    "AccountID": "ACC00211",
+    "DateID": 141,
+    "Amount": -2803.66,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000254",
+    "AccountID": "ACC00490",
+    "DateID": 497,
+    "Amount": 8426.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000255",
+    "AccountID": "ACC00032",
+    "DateID": 569,
+    "Amount": 9489.23,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000256",
+    "AccountID": "ACC00114",
+    "DateID": 1058,
+    "Amount": 8450.37,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000257",
+    "AccountID": "ACC00311",
+    "DateID": 136,
+    "Amount": 12781.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000258",
+    "AccountID": "ACC00097",
+    "DateID": 724,
+    "Amount": 11016.74,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000259",
+    "AccountID": "ACC00164",
+    "DateID": 306,
+    "Amount": -697.53,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000260",
+    "AccountID": "ACC00291",
+    "DateID": 1793,
+    "Amount": -1106.8,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000261",
+    "AccountID": "ACC00341",
+    "DateID": 653,
+    "Amount": 7415.9,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000262",
+    "AccountID": "ACC00435",
+    "DateID": 1432,
+    "Amount": 13999.94,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000263",
+    "AccountID": "ACC00033",
+    "DateID": 270,
+    "Amount": -827.78,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000264",
+    "AccountID": "ACC00421",
+    "DateID": 1614,
+    "Amount": 6296.56,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000265",
+    "AccountID": "ACC00118",
+    "DateID": 164,
+    "Amount": 969.13,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000266",
+    "AccountID": "ACC00466",
+    "DateID": 618,
+    "Amount": -572.32,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000267",
+    "AccountID": "ACC00290",
+    "DateID": 218,
+    "Amount": 309.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000268",
+    "AccountID": "ACC00218",
+    "DateID": 182,
+    "Amount": 1231.85,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000269",
+    "AccountID": "ACC00061",
+    "DateID": 592,
+    "Amount": 6573.87,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000270",
+    "AccountID": "ACC00137",
+    "DateID": 1126,
+    "Amount": 12110.39,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000271",
+    "AccountID": "ACC00173",
+    "DateID": 994,
+    "Amount": 4830.14,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000272",
+    "AccountID": "ACC00256",
+    "DateID": 1558,
+    "Amount": 17.08,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000273",
+    "AccountID": "ACC00258",
+    "DateID": 76,
+    "Amount": -2697.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000274",
+    "AccountID": "ACC00122",
+    "DateID": 358,
+    "Amount": 717.85,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000275",
+    "AccountID": "ACC00468",
+    "DateID": 786,
+    "Amount": -1501.43,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000276",
+    "AccountID": "ACC00006",
+    "DateID": 1736,
+    "Amount": -2738.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000277",
+    "AccountID": "ACC00155",
+    "DateID": 471,
+    "Amount": 11468.89,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000278",
+    "AccountID": "ACC00220",
+    "DateID": 26,
+    "Amount": 7514.51,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000279",
+    "AccountID": "ACC00084",
+    "DateID": 695,
+    "Amount": -881.86,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000280",
+    "AccountID": "ACC00250",
+    "DateID": 1152,
+    "Amount": -2002.87,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000281",
+    "AccountID": "ACC00184",
+    "DateID": 875,
+    "Amount": -670.0,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000282",
+    "AccountID": "ACC00383",
+    "DateID": 795,
+    "Amount": 13616.64,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000283",
+    "AccountID": "ACC00068",
+    "DateID": 1783,
+    "Amount": 7245.38,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000284",
+    "AccountID": "ACC00173",
+    "DateID": 984,
+    "Amount": 305.34,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000285",
+    "AccountID": "ACC00059",
+    "DateID": 1724,
+    "Amount": 7818.88,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000286",
+    "AccountID": "ACC00052",
+    "DateID": 369,
+    "Amount": 7101.62,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000287",
+    "AccountID": "ACC00327",
+    "DateID": 1705,
+    "Amount": 6412.91,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000288",
+    "AccountID": "ACC00056",
+    "DateID": 283,
+    "Amount": 14858.96,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000289",
+    "AccountID": "ACC00007",
+    "DateID": 1533,
+    "Amount": -2890.85,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000290",
+    "AccountID": "ACC00119",
+    "DateID": 1354,
+    "Amount": 9192.45,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000291",
+    "AccountID": "ACC00461",
+    "DateID": 1382,
+    "Amount": 10852.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000292",
+    "AccountID": "ACC00184",
+    "DateID": 868,
+    "Amount": 6865.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000293",
+    "AccountID": "ACC00498",
+    "DateID": 634,
+    "Amount": 14003.01,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000294",
+    "AccountID": "ACC00482",
+    "DateID": 498,
+    "Amount": 7430.95,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000295",
+    "AccountID": "ACC00309",
+    "DateID": 583,
+    "Amount": 1046.42,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000296",
+    "AccountID": "ACC00414",
+    "DateID": 1250,
+    "Amount": 7692.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000297",
+    "AccountID": "ACC00330",
+    "DateID": 799,
+    "Amount": 12172.18,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000298",
+    "AccountID": "ACC00202",
+    "DateID": 345,
+    "Amount": -239.79,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000299",
+    "AccountID": "ACC00202",
+    "DateID": 10,
+    "Amount": 3784.61,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000300",
+    "AccountID": "ACC00426",
+    "DateID": 1077,
+    "Amount": -2329.72,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000301",
+    "AccountID": "ACC00385",
+    "DateID": 1358,
+    "Amount": 12308.74,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000302",
+    "AccountID": "ACC00408",
+    "DateID": 1335,
+    "Amount": 12299.55,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000303",
+    "AccountID": "ACC00114",
+    "DateID": 1247,
+    "Amount": -2749.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000304",
+    "AccountID": "ACC00155",
+    "DateID": 277,
+    "Amount": 14913.37,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000305",
+    "AccountID": "ACC00345",
+    "DateID": 978,
+    "Amount": 14051.55,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000306",
+    "AccountID": "ACC00096",
+    "DateID": 939,
+    "Amount": 8043.11,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000307",
+    "AccountID": "ACC00444",
+    "DateID": 1731,
+    "Amount": 806.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000308",
+    "AccountID": "ACC00308",
+    "DateID": 1254,
+    "Amount": 11605.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000309",
+    "AccountID": "ACC00278",
+    "DateID": 1287,
+    "Amount": 14668.43,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000310",
+    "AccountID": "ACC00348",
+    "DateID": 142,
+    "Amount": 12369.3,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000311",
+    "AccountID": "ACC00337",
+    "DateID": 1437,
+    "Amount": 2920.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000312",
+    "AccountID": "ACC00260",
+    "DateID": 1655,
+    "Amount": 8433.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000313",
+    "AccountID": "ACC00368",
+    "DateID": 1419,
+    "Amount": 766.97,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000314",
+    "AccountID": "ACC00307",
+    "DateID": 514,
+    "Amount": 2216.43,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000315",
+    "AccountID": "ACC00493",
+    "DateID": 1447,
+    "Amount": 4902.53,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000316",
+    "AccountID": "ACC00387",
+    "DateID": 738,
+    "Amount": 2742.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000317",
+    "AccountID": "ACC00056",
+    "DateID": 1037,
+    "Amount": 12354.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000318",
+    "AccountID": "ACC00492",
+    "DateID": 1494,
+    "Amount": -2235.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000319",
+    "AccountID": "ACC00467",
+    "DateID": 24,
+    "Amount": 3820.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000320",
+    "AccountID": "ACC00342",
+    "DateID": 80,
+    "Amount": 5657.31,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000321",
+    "AccountID": "ACC00165",
+    "DateID": 1211,
+    "Amount": 9131.41,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000322",
+    "AccountID": "ACC00292",
+    "DateID": 75,
+    "Amount": 12941.31,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000323",
+    "AccountID": "ACC00487",
+    "DateID": 1491,
+    "Amount": -988.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000324",
+    "AccountID": "ACC00119",
+    "DateID": 1016,
+    "Amount": 1478.11,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000325",
+    "AccountID": "ACC00024",
+    "DateID": 1139,
+    "Amount": 5017.53,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000326",
+    "AccountID": "ACC00097",
+    "DateID": 228,
+    "Amount": 12988.68,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000327",
+    "AccountID": "ACC00142",
+    "DateID": 189,
+    "Amount": 4575.47,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000328",
+    "AccountID": "ACC00349",
+    "DateID": 329,
+    "Amount": 10758.25,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000329",
+    "AccountID": "ACC00438",
+    "DateID": 1037,
+    "Amount": -2451.87,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000330",
+    "AccountID": "ACC00288",
+    "DateID": 1520,
+    "Amount": -2926.86,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000331",
+    "AccountID": "ACC00230",
+    "DateID": 1770,
+    "Amount": 8719.27,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000332",
+    "AccountID": "ACC00197",
+    "DateID": 1108,
+    "Amount": 6706.18,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000333",
+    "AccountID": "ACC00063",
+    "DateID": 899,
+    "Amount": 2595.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000334",
+    "AccountID": "ACC00419",
+    "DateID": 1660,
+    "Amount": 2736.18,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000335",
+    "AccountID": "ACC00090",
+    "DateID": 1126,
+    "Amount": -2086.18,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000336",
+    "AccountID": "ACC00345",
+    "DateID": 1323,
+    "Amount": 5982.85,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000337",
+    "AccountID": "ACC00084",
+    "DateID": 1431,
+    "Amount": 12936.41,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000338",
+    "AccountID": "ACC00060",
+    "DateID": 1782,
+    "Amount": 4789.67,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000339",
+    "AccountID": "ACC00193",
+    "DateID": 1786,
+    "Amount": 12672.25,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000340",
+    "AccountID": "ACC00197",
+    "DateID": 320,
+    "Amount": 4087.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000341",
+    "AccountID": "ACC00272",
+    "DateID": 828,
+    "Amount": 4007.38,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000342",
+    "AccountID": "ACC00153",
+    "DateID": 112,
+    "Amount": 2110.6,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000343",
+    "AccountID": "ACC00256",
+    "DateID": 1205,
+    "Amount": -1095.03,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000344",
+    "AccountID": "ACC00318",
+    "DateID": 937,
+    "Amount": 12037.76,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000345",
+    "AccountID": "ACC00230",
+    "DateID": 368,
+    "Amount": 3048.36,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000346",
+    "AccountID": "ACC00315",
+    "DateID": 1445,
+    "Amount": 938.41,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000347",
+    "AccountID": "ACC00339",
+    "DateID": 542,
+    "Amount": 11614.43,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000348",
+    "AccountID": "ACC00298",
+    "DateID": 1446,
+    "Amount": 5258.55,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000349",
+    "AccountID": "ACC00305",
+    "DateID": 414,
+    "Amount": 6930.49,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000350",
+    "AccountID": "ACC00310",
+    "DateID": 392,
+    "Amount": 48.48,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000351",
+    "AccountID": "ACC00178",
+    "DateID": 1338,
+    "Amount": 8982.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000352",
+    "AccountID": "ACC00246",
+    "DateID": 12,
+    "Amount": -910.58,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000353",
+    "AccountID": "ACC00009",
+    "DateID": 1451,
+    "Amount": 287.55,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000354",
+    "AccountID": "ACC00152",
+    "DateID": 1798,
+    "Amount": 9903.88,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000355",
+    "AccountID": "ACC00211",
+    "DateID": 1808,
+    "Amount": 7413.75,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000356",
+    "AccountID": "ACC00228",
+    "DateID": 373,
+    "Amount": -1074.91,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000357",
+    "AccountID": "ACC00131",
+    "DateID": 426,
+    "Amount": 11779.93,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000358",
+    "AccountID": "ACC00079",
+    "DateID": 880,
+    "Amount": -737.06,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000359",
+    "AccountID": "ACC00013",
+    "DateID": 1265,
+    "Amount": 8710.11,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000360",
+    "AccountID": "ACC00291",
+    "DateID": 355,
+    "Amount": 14654.8,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000361",
+    "AccountID": "ACC00421",
+    "DateID": 1088,
+    "Amount": 10429.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000362",
+    "AccountID": "ACC00369",
+    "DateID": 1072,
+    "Amount": 14183.91,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000363",
+    "AccountID": "ACC00036",
+    "DateID": 130,
+    "Amount": 10271.05,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000364",
+    "AccountID": "ACC00428",
+    "DateID": 352,
+    "Amount": 2883.72,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000365",
+    "AccountID": "ACC00377",
+    "DateID": 1203,
+    "Amount": 13826.94,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000366",
+    "AccountID": "ACC00059",
+    "DateID": 1732,
+    "Amount": 3348.3,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000367",
+    "AccountID": "ACC00351",
+    "DateID": 1663,
+    "Amount": -744.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000368",
+    "AccountID": "ACC00380",
+    "DateID": 55,
+    "Amount": 8962.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000369",
+    "AccountID": "ACC00244",
+    "DateID": 1370,
+    "Amount": 14056.08,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000370",
+    "AccountID": "ACC00187",
+    "DateID": 731,
+    "Amount": 14629.45,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000371",
+    "AccountID": "ACC00420",
+    "DateID": 54,
+    "Amount": 9371.06,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000372",
+    "AccountID": "ACC00368",
+    "DateID": 1006,
+    "Amount": 14893.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000373",
+    "AccountID": "ACC00022",
+    "DateID": 1237,
+    "Amount": 6213.48,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000374",
+    "AccountID": "ACC00030",
+    "DateID": 864,
+    "Amount": 2491.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000375",
+    "AccountID": "ACC00336",
+    "DateID": 209,
+    "Amount": -548.6,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000376",
+    "AccountID": "ACC00088",
+    "DateID": 1056,
+    "Amount": 6189.72,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000377",
+    "AccountID": "ACC00288",
+    "DateID": 1521,
+    "Amount": 13493.0,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000378",
+    "AccountID": "ACC00272",
+    "DateID": 954,
+    "Amount": 6016.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000379",
+    "AccountID": "ACC00389",
+    "DateID": 374,
+    "Amount": -1290.58,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000380",
+    "AccountID": "ACC00299",
+    "DateID": 1261,
+    "Amount": -1511.29,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000381",
+    "AccountID": "ACC00251",
+    "DateID": 511,
+    "Amount": 12591.02,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000382",
+    "AccountID": "ACC00480",
+    "DateID": 209,
+    "Amount": -1207.46,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000383",
+    "AccountID": "ACC00027",
+    "DateID": 1429,
+    "Amount": -1424.71,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000384",
+    "AccountID": "ACC00265",
+    "DateID": 617,
+    "Amount": -1663.28,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000385",
+    "AccountID": "ACC00077",
+    "DateID": 344,
+    "Amount": 6982.86,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000386",
+    "AccountID": "ACC00386",
+    "DateID": 83,
+    "Amount": 8635.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000387",
+    "AccountID": "ACC00407",
+    "DateID": 171,
+    "Amount": 1098.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000388",
+    "AccountID": "ACC00465",
+    "DateID": 1687,
+    "Amount": 2387.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000389",
+    "AccountID": "ACC00288",
+    "DateID": 425,
+    "Amount": 6321.22,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000390",
+    "AccountID": "ACC00096",
+    "DateID": 801,
+    "Amount": 5146.51,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000391",
+    "AccountID": "ACC00378",
+    "DateID": 953,
+    "Amount": 9479.08,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000392",
+    "AccountID": "ACC00398",
+    "DateID": 504,
+    "Amount": 12727.07,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000393",
+    "AccountID": "ACC00030",
+    "DateID": 1679,
+    "Amount": -2136.57,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000394",
+    "AccountID": "ACC00187",
+    "DateID": 10,
+    "Amount": 5496.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000395",
+    "AccountID": "ACC00480",
+    "DateID": 914,
+    "Amount": -817.32,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000396",
+    "AccountID": "ACC00349",
+    "DateID": 79,
+    "Amount": 485.88,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000397",
+    "AccountID": "ACC00050",
+    "DateID": 918,
+    "Amount": 9721.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000398",
+    "AccountID": "ACC00216",
+    "DateID": 1042,
+    "Amount": 7646.33,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000399",
+    "AccountID": "ACC00232",
+    "DateID": 659,
+    "Amount": 255.77,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000400",
+    "AccountID": "ACC00051",
+    "DateID": 1168,
+    "Amount": 8512.74,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000401",
+    "AccountID": "ACC00244",
+    "DateID": 98,
+    "Amount": 6323.78,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000402",
+    "AccountID": "ACC00094",
+    "DateID": 101,
+    "Amount": 8843.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000403",
+    "AccountID": "ACC00093",
+    "DateID": 649,
+    "Amount": 13714.38,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000404",
+    "AccountID": "ACC00205",
+    "DateID": 649,
+    "Amount": 8528.15,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000405",
+    "AccountID": "ACC00333",
+    "DateID": 537,
+    "Amount": 2982.96,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000406",
+    "AccountID": "ACC00492",
+    "DateID": 711,
+    "Amount": 4657.74,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000407",
+    "AccountID": "ACC00382",
+    "DateID": 573,
+    "Amount": 13440.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000408",
+    "AccountID": "ACC00350",
+    "DateID": 1054,
+    "Amount": 12645.49,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000409",
+    "AccountID": "ACC00383",
+    "DateID": 537,
+    "Amount": 9942.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000410",
+    "AccountID": "ACC00223",
+    "DateID": 739,
+    "Amount": -625.67,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000411",
+    "AccountID": "ACC00221",
+    "DateID": 1284,
+    "Amount": 13647.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000412",
+    "AccountID": "ACC00208",
+    "DateID": 978,
+    "Amount": 9988.58,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000413",
+    "AccountID": "ACC00188",
+    "DateID": 309,
+    "Amount": 4110.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000414",
+    "AccountID": "ACC00245",
+    "DateID": 1560,
+    "Amount": 1048.46,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000415",
+    "AccountID": "ACC00052",
+    "DateID": 1112,
+    "Amount": 6742.35,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000416",
+    "AccountID": "ACC00068",
+    "DateID": 1430,
+    "Amount": -2728.08,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000417",
+    "AccountID": "ACC00328",
+    "DateID": 1700,
+    "Amount": 5785.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000418",
+    "AccountID": "ACC00289",
+    "DateID": 1391,
+    "Amount": 8867.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000419",
+    "AccountID": "ACC00149",
+    "DateID": 1417,
+    "Amount": 221.78,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000420",
+    "AccountID": "ACC00227",
+    "DateID": 1616,
+    "Amount": -1560.42,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000421",
+    "AccountID": "ACC00282",
+    "DateID": 1195,
+    "Amount": 4272.8,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000422",
+    "AccountID": "ACC00070",
+    "DateID": 338,
+    "Amount": 5608.29,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000423",
+    "AccountID": "ACC00481",
+    "DateID": 23,
+    "Amount": 2056.39,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000424",
+    "AccountID": "ACC00186",
+    "DateID": 1116,
+    "Amount": 1119.17,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000425",
+    "AccountID": "ACC00278",
+    "DateID": 815,
+    "Amount": 562.35,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000426",
+    "AccountID": "ACC00212",
+    "DateID": 3,
+    "Amount": 3735.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000427",
+    "AccountID": "ACC00220",
+    "DateID": 1675,
+    "Amount": 4853.0,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000428",
+    "AccountID": "ACC00095",
+    "DateID": 1030,
+    "Amount": 13780.51,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000429",
+    "AccountID": "ACC00032",
+    "DateID": 1730,
+    "Amount": 1946.36,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000430",
+    "AccountID": "ACC00225",
+    "DateID": 1332,
+    "Amount": 557.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000431",
+    "AccountID": "ACC00407",
+    "DateID": 433,
+    "Amount": -251.68,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000432",
+    "AccountID": "ACC00337",
+    "DateID": 947,
+    "Amount": -589.3,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000433",
+    "AccountID": "ACC00471",
+    "DateID": 750,
+    "Amount": 5928.02,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000434",
+    "AccountID": "ACC00427",
+    "DateID": 35,
+    "Amount": 4362.94,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000435",
+    "AccountID": "ACC00349",
+    "DateID": 647,
+    "Amount": -2941.2,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000436",
+    "AccountID": "ACC00316",
+    "DateID": 1403,
+    "Amount": -2547.22,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000437",
+    "AccountID": "ACC00079",
+    "DateID": 813,
+    "Amount": -431.77,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000438",
+    "AccountID": "ACC00251",
+    "DateID": 1402,
+    "Amount": 12492.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000439",
+    "AccountID": "ACC00160",
+    "DateID": 328,
+    "Amount": -2048.05,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000440",
+    "AccountID": "ACC00165",
+    "DateID": 991,
+    "Amount": 4623.31,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000441",
+    "AccountID": "ACC00423",
+    "DateID": 529,
+    "Amount": 9850.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000442",
+    "AccountID": "ACC00225",
+    "DateID": 52,
+    "Amount": 390.25,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000443",
+    "AccountID": "ACC00039",
+    "DateID": 1579,
+    "Amount": -1191.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000444",
+    "AccountID": "ACC00365",
+    "DateID": 547,
+    "Amount": 858.42,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000445",
+    "AccountID": "ACC00234",
+    "DateID": 452,
+    "Amount": 8778.24,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000446",
+    "AccountID": "ACC00342",
+    "DateID": 5,
+    "Amount": -314.28,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000447",
+    "AccountID": "ACC00377",
+    "DateID": 138,
+    "Amount": 2292.89,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000448",
+    "AccountID": "ACC00463",
+    "DateID": 1735,
+    "Amount": 11900.8,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000449",
+    "AccountID": "ACC00099",
+    "DateID": 232,
+    "Amount": 7956.25,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000450",
+    "AccountID": "ACC00339",
+    "DateID": 701,
+    "Amount": 3446.68,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000451",
+    "AccountID": "ACC00249",
+    "DateID": 607,
+    "Amount": 12878.35,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000452",
+    "AccountID": "ACC00211",
+    "DateID": 53,
+    "Amount": 27.49,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000453",
+    "AccountID": "ACC00097",
+    "DateID": 892,
+    "Amount": 10642.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000454",
+    "AccountID": "ACC00239",
+    "DateID": 1613,
+    "Amount": 6091.43,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000455",
+    "AccountID": "ACC00474",
+    "DateID": 406,
+    "Amount": 6609.57,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000456",
+    "AccountID": "ACC00295",
+    "DateID": 1791,
+    "Amount": 5823.01,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000457",
+    "AccountID": "ACC00165",
+    "DateID": 1090,
+    "Amount": -2564.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000458",
+    "AccountID": "ACC00302",
+    "DateID": 349,
+    "Amount": 13035.35,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000459",
+    "AccountID": "ACC00450",
+    "DateID": 1823,
+    "Amount": 3334.83,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000460",
+    "AccountID": "ACC00425",
+    "DateID": 628,
+    "Amount": -494.53,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000461",
+    "AccountID": "ACC00286",
+    "DateID": 1224,
+    "Amount": 4143.4,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000462",
+    "AccountID": "ACC00418",
+    "DateID": 353,
+    "Amount": 11667.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000463",
+    "AccountID": "ACC00404",
+    "DateID": 1064,
+    "Amount": 5096.61,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000464",
+    "AccountID": "ACC00319",
+    "DateID": 15,
+    "Amount": 14456.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000465",
+    "AccountID": "ACC00418",
+    "DateID": 1770,
+    "Amount": 3326.19,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000466",
+    "AccountID": "ACC00231",
+    "DateID": 1047,
+    "Amount": 7612.26,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000467",
+    "AccountID": "ACC00246",
+    "DateID": 703,
+    "Amount": 13666.39,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000468",
+    "AccountID": "ACC00182",
+    "DateID": 1686,
+    "Amount": -1666.15,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000469",
+    "AccountID": "ACC00295",
+    "DateID": 154,
+    "Amount": 2336.13,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000470",
+    "AccountID": "ACC00490",
+    "DateID": 867,
+    "Amount": 978.69,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000471",
+    "AccountID": "ACC00332",
+    "DateID": 1113,
+    "Amount": 10526.59,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000472",
+    "AccountID": "ACC00341",
+    "DateID": 229,
+    "Amount": 3205.48,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000473",
+    "AccountID": "ACC00050",
+    "DateID": 360,
+    "Amount": 12730.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000474",
+    "AccountID": "ACC00055",
+    "DateID": 1709,
+    "Amount": 11956.42,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000475",
+    "AccountID": "ACC00089",
+    "DateID": 611,
+    "Amount": 10390.52,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000476",
+    "AccountID": "ACC00014",
+    "DateID": 548,
+    "Amount": -1771.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000477",
+    "AccountID": "ACC00219",
+    "DateID": 886,
+    "Amount": 2921.65,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000478",
+    "AccountID": "ACC00345",
+    "DateID": 119,
+    "Amount": 6275.61,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000479",
+    "AccountID": "ACC00147",
+    "DateID": 47,
+    "Amount": 1642.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000480",
+    "AccountID": "ACC00139",
+    "DateID": 1356,
+    "Amount": 13791.87,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000481",
+    "AccountID": "ACC00333",
+    "DateID": 1734,
+    "Amount": 8302.91,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000482",
+    "AccountID": "ACC00454",
+    "DateID": 411,
+    "Amount": 1850.11,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000483",
+    "AccountID": "ACC00007",
+    "DateID": 1014,
+    "Amount": 9954.33,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000484",
+    "AccountID": "ACC00350",
+    "DateID": 596,
+    "Amount": 14850.26,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000485",
+    "AccountID": "ACC00268",
+    "DateID": 126,
+    "Amount": 7200.95,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000486",
+    "AccountID": "ACC00012",
+    "DateID": 479,
+    "Amount": 9584.86,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000487",
+    "AccountID": "ACC00241",
+    "DateID": 822,
+    "Amount": 10005.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000488",
+    "AccountID": "ACC00197",
+    "DateID": 331,
+    "Amount": 9998.86,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000489",
+    "AccountID": "ACC00468",
+    "DateID": 1473,
+    "Amount": 8969.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000490",
+    "AccountID": "ACC00376",
+    "DateID": 18,
+    "Amount": 4194.67,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000491",
+    "AccountID": "ACC00088",
+    "DateID": 854,
+    "Amount": 558.89,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000492",
+    "AccountID": "ACC00393",
+    "DateID": 1003,
+    "Amount": 1797.29,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000493",
+    "AccountID": "ACC00204",
+    "DateID": 503,
+    "Amount": 8200.39,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000494",
+    "AccountID": "ACC00038",
+    "DateID": 252,
+    "Amount": 2767.63,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000495",
+    "AccountID": "ACC00429",
+    "DateID": 367,
+    "Amount": 12714.34,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000496",
+    "AccountID": "ACC00197",
+    "DateID": 1672,
+    "Amount": 10010.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000497",
+    "AccountID": "ACC00319",
+    "DateID": 409,
+    "Amount": -2279.18,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000498",
+    "AccountID": "ACC00043",
+    "DateID": 353,
+    "Amount": 9865.52,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000499",
+    "AccountID": "ACC00039",
+    "DateID": 756,
+    "Amount": 2033.57,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000500",
+    "AccountID": "ACC00082",
+    "DateID": 473,
+    "Amount": 7735.47,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000501",
+    "AccountID": "ACC00441",
+    "DateID": 284,
+    "Amount": 14875.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000502",
+    "AccountID": "ACC00419",
+    "DateID": 865,
+    "Amount": 9239.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000503",
+    "AccountID": "ACC00323",
+    "DateID": 1586,
+    "Amount": -1807.14,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000504",
+    "AccountID": "ACC00183",
+    "DateID": 1167,
+    "Amount": -2902.12,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000505",
+    "AccountID": "ACC00254",
+    "DateID": 125,
+    "Amount": 12196.95,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000506",
+    "AccountID": "ACC00030",
+    "DateID": 550,
+    "Amount": 12551.58,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000507",
+    "AccountID": "ACC00347",
+    "DateID": 622,
+    "Amount": 7669.03,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000508",
+    "AccountID": "ACC00485",
+    "DateID": 598,
+    "Amount": -1892.98,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000509",
+    "AccountID": "ACC00117",
+    "DateID": 388,
+    "Amount": -2060.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000510",
+    "AccountID": "ACC00079",
+    "DateID": 1422,
+    "Amount": 13351.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000511",
+    "AccountID": "ACC00432",
+    "DateID": 480,
+    "Amount": 9029.41,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000512",
+    "AccountID": "ACC00487",
+    "DateID": 329,
+    "Amount": 1414.16,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000513",
+    "AccountID": "ACC00390",
+    "DateID": 1019,
+    "Amount": 14608.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000514",
+    "AccountID": "ACC00442",
+    "DateID": 1640,
+    "Amount": 1757.54,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000515",
+    "AccountID": "ACC00028",
+    "DateID": 1277,
+    "Amount": 13307.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000516",
+    "AccountID": "ACC00140",
+    "DateID": 182,
+    "Amount": -1763.92,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000517",
+    "AccountID": "ACC00206",
+    "DateID": 1302,
+    "Amount": 5824.54,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000518",
+    "AccountID": "ACC00423",
+    "DateID": 1422,
+    "Amount": 11280.52,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000519",
+    "AccountID": "ACC00455",
+    "DateID": 1496,
+    "Amount": 10064.63,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000520",
+    "AccountID": "ACC00227",
+    "DateID": 1052,
+    "Amount": 4561.57,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000521",
+    "AccountID": "ACC00009",
+    "DateID": 609,
+    "Amount": 9749.28,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000522",
+    "AccountID": "ACC00231",
+    "DateID": 84,
+    "Amount": 3229.89,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000523",
+    "AccountID": "ACC00346",
+    "DateID": 1331,
+    "Amount": -2967.77,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000524",
+    "AccountID": "ACC00287",
+    "DateID": 1131,
+    "Amount": 8298.93,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000525",
+    "AccountID": "ACC00210",
+    "DateID": 767,
+    "Amount": 14378.52,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000526",
+    "AccountID": "ACC00443",
+    "DateID": 498,
+    "Amount": 13528.98,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000527",
+    "AccountID": "ACC00446",
+    "DateID": 593,
+    "Amount": 14608.29,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000528",
+    "AccountID": "ACC00298",
+    "DateID": 1810,
+    "Amount": 13970.41,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000529",
+    "AccountID": "ACC00189",
+    "DateID": 418,
+    "Amount": 11162.22,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000530",
+    "AccountID": "ACC00395",
+    "DateID": 1679,
+    "Amount": 1857.09,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000531",
+    "AccountID": "ACC00173",
+    "DateID": 870,
+    "Amount": 7154.62,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000532",
+    "AccountID": "ACC00456",
+    "DateID": 1599,
+    "Amount": 8199.6,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000533",
+    "AccountID": "ACC00007",
+    "DateID": 1285,
+    "Amount": 11206.85,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000534",
+    "AccountID": "ACC00051",
+    "DateID": 1583,
+    "Amount": 155.28,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000535",
+    "AccountID": "ACC00355",
+    "DateID": 591,
+    "Amount": 1585.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000536",
+    "AccountID": "ACC00430",
+    "DateID": 1191,
+    "Amount": -832.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000537",
+    "AccountID": "ACC00107",
+    "DateID": 1148,
+    "Amount": 5301.47,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000538",
+    "AccountID": "ACC00273",
+    "DateID": 247,
+    "Amount": 6317.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000539",
+    "AccountID": "ACC00361",
+    "DateID": 346,
+    "Amount": 7751.04,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000540",
+    "AccountID": "ACC00267",
+    "DateID": 898,
+    "Amount": 5464.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000541",
+    "AccountID": "ACC00290",
+    "DateID": 685,
+    "Amount": 2836.93,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000542",
+    "AccountID": "ACC00425",
+    "DateID": 787,
+    "Amount": 14743.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000543",
+    "AccountID": "ACC00190",
+    "DateID": 1789,
+    "Amount": 9943.22,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000544",
+    "AccountID": "ACC00049",
+    "DateID": 226,
+    "Amount": 14095.15,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000545",
+    "AccountID": "ACC00399",
+    "DateID": 600,
+    "Amount": 1539.35,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000546",
+    "AccountID": "ACC00210",
+    "DateID": 1672,
+    "Amount": 13297.17,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000547",
+    "AccountID": "ACC00447",
+    "DateID": 288,
+    "Amount": 11780.8,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000548",
+    "AccountID": "ACC00143",
+    "DateID": 687,
+    "Amount": 5343.28,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000549",
+    "AccountID": "ACC00356",
+    "DateID": 623,
+    "Amount": -2411.92,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000550",
+    "AccountID": "ACC00404",
+    "DateID": 1343,
+    "Amount": 13190.03,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000551",
+    "AccountID": "ACC00007",
+    "DateID": 690,
+    "Amount": 9664.78,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000552",
+    "AccountID": "ACC00005",
+    "DateID": 488,
+    "Amount": 14982.79,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000553",
+    "AccountID": "ACC00217",
+    "DateID": 1089,
+    "Amount": 10952.53,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000554",
+    "AccountID": "ACC00447",
+    "DateID": 209,
+    "Amount": 12889.62,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000555",
+    "AccountID": "ACC00308",
+    "DateID": 254,
+    "Amount": 376.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000556",
+    "AccountID": "ACC00466",
+    "DateID": 1577,
+    "Amount": 4754.61,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000557",
+    "AccountID": "ACC00169",
+    "DateID": 950,
+    "Amount": -1211.86,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000558",
+    "AccountID": "ACC00425",
+    "DateID": 1054,
+    "Amount": 3304.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000559",
+    "AccountID": "ACC00280",
+    "DateID": 1359,
+    "Amount": 1861.62,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000560",
+    "AccountID": "ACC00500",
+    "DateID": 119,
+    "Amount": 9440.9,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000561",
+    "AccountID": "ACC00019",
+    "DateID": 554,
+    "Amount": 8343.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000562",
+    "AccountID": "ACC00414",
+    "DateID": 1555,
+    "Amount": 6804.74,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000563",
+    "AccountID": "ACC00028",
+    "DateID": 1534,
+    "Amount": 4515.47,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000564",
+    "AccountID": "ACC00305",
+    "DateID": 961,
+    "Amount": 11271.11,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000565",
+    "AccountID": "ACC00225",
+    "DateID": 1658,
+    "Amount": 2972.4,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000566",
+    "AccountID": "ACC00125",
+    "DateID": 1211,
+    "Amount": 9446.17,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000567",
+    "AccountID": "ACC00065",
+    "DateID": 68,
+    "Amount": 5399.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000568",
+    "AccountID": "ACC00355",
+    "DateID": 1502,
+    "Amount": -2239.75,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000569",
+    "AccountID": "ACC00337",
+    "DateID": 565,
+    "Amount": -1909.55,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000570",
+    "AccountID": "ACC00277",
+    "DateID": 1057,
+    "Amount": 3031.01,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000571",
+    "AccountID": "ACC00209",
+    "DateID": 1150,
+    "Amount": 6323.86,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000572",
+    "AccountID": "ACC00091",
+    "DateID": 957,
+    "Amount": 5661.91,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000573",
+    "AccountID": "ACC00046",
+    "DateID": 257,
+    "Amount": -932.88,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000574",
+    "AccountID": "ACC00298",
+    "DateID": 1725,
+    "Amount": 13414.52,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000575",
+    "AccountID": "ACC00143",
+    "DateID": 1464,
+    "Amount": -51.31,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000576",
+    "AccountID": "ACC00365",
+    "DateID": 998,
+    "Amount": 5178.43,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000577",
+    "AccountID": "ACC00348",
+    "DateID": 182,
+    "Amount": -1373.69,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000578",
+    "AccountID": "ACC00036",
+    "DateID": 1397,
+    "Amount": 8814.39,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000579",
+    "AccountID": "ACC00306",
+    "DateID": 464,
+    "Amount": 4551.69,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000580",
+    "AccountID": "ACC00182",
+    "DateID": 1675,
+    "Amount": 1972.07,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000581",
+    "AccountID": "ACC00278",
+    "DateID": 782,
+    "Amount": 12056.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000582",
+    "AccountID": "ACC00087",
+    "DateID": 1148,
+    "Amount": 5253.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000583",
+    "AccountID": "ACC00221",
+    "DateID": 1250,
+    "Amount": 13050.87,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000584",
+    "AccountID": "ACC00222",
+    "DateID": 1419,
+    "Amount": 4500.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000585",
+    "AccountID": "ACC00228",
+    "DateID": 1691,
+    "Amount": 4013.77,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000586",
+    "AccountID": "ACC00470",
+    "DateID": 475,
+    "Amount": 7835.78,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000587",
+    "AccountID": "ACC00106",
+    "DateID": 231,
+    "Amount": 6102.8,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000588",
+    "AccountID": "ACC00274",
+    "DateID": 1812,
+    "Amount": 7467.17,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000589",
+    "AccountID": "ACC00002",
+    "DateID": 657,
+    "Amount": 14856.08,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000590",
+    "AccountID": "ACC00473",
+    "DateID": 186,
+    "Amount": 9030.73,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000591",
+    "AccountID": "ACC00343",
+    "DateID": 1676,
+    "Amount": 4083.25,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000592",
+    "AccountID": "ACC00181",
+    "DateID": 353,
+    "Amount": 9550.04,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000593",
+    "AccountID": "ACC00236",
+    "DateID": 1734,
+    "Amount": 11203.65,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000594",
+    "AccountID": "ACC00474",
+    "DateID": 162,
+    "Amount": 3968.93,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000595",
+    "AccountID": "ACC00071",
+    "DateID": 906,
+    "Amount": 10061.87,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000596",
+    "AccountID": "ACC00171",
+    "DateID": 637,
+    "Amount": 3024.34,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000597",
+    "AccountID": "ACC00447",
+    "DateID": 842,
+    "Amount": 2730.48,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000598",
+    "AccountID": "ACC00366",
+    "DateID": 1415,
+    "Amount": -2607.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000599",
+    "AccountID": "ACC00197",
+    "DateID": 735,
+    "Amount": 6771.58,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000600",
+    "AccountID": "ACC00488",
+    "DateID": 1810,
+    "Amount": 8971.44,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000601",
+    "AccountID": "ACC00018",
+    "DateID": 746,
+    "Amount": 654.52,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000602",
+    "AccountID": "ACC00438",
+    "DateID": 1458,
+    "Amount": 5228.6,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000603",
+    "AccountID": "ACC00400",
+    "DateID": 550,
+    "Amount": -477.71,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000604",
+    "AccountID": "ACC00434",
+    "DateID": 1443,
+    "Amount": 1005.83,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000605",
+    "AccountID": "ACC00442",
+    "DateID": 234,
+    "Amount": 10636.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000606",
+    "AccountID": "ACC00163",
+    "DateID": 330,
+    "Amount": 2464.17,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000607",
+    "AccountID": "ACC00097",
+    "DateID": 1544,
+    "Amount": 4274.85,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000608",
+    "AccountID": "ACC00100",
+    "DateID": 1803,
+    "Amount": -1424.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000609",
+    "AccountID": "ACC00479",
+    "DateID": 226,
+    "Amount": 6797.16,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000610",
+    "AccountID": "ACC00275",
+    "DateID": 545,
+    "Amount": -2556.97,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000611",
+    "AccountID": "ACC00388",
+    "DateID": 393,
+    "Amount": -2837.53,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000612",
+    "AccountID": "ACC00184",
+    "DateID": 113,
+    "Amount": 2957.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000613",
+    "AccountID": "ACC00059",
+    "DateID": 1101,
+    "Amount": 9463.76,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000614",
+    "AccountID": "ACC00322",
+    "DateID": 1051,
+    "Amount": 4562.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000615",
+    "AccountID": "ACC00163",
+    "DateID": 1281,
+    "Amount": -1342.21,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000616",
+    "AccountID": "ACC00422",
+    "DateID": 1721,
+    "Amount": 13311.59,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000617",
+    "AccountID": "ACC00002",
+    "DateID": 1239,
+    "Amount": -438.44,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000618",
+    "AccountID": "ACC00450",
+    "DateID": 1645,
+    "Amount": 13840.57,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000619",
+    "AccountID": "ACC00083",
+    "DateID": 611,
+    "Amount": 9260.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000620",
+    "AccountID": "ACC00189",
+    "DateID": 97,
+    "Amount": 12460.19,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000621",
+    "AccountID": "ACC00040",
+    "DateID": 1138,
+    "Amount": 7202.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000622",
+    "AccountID": "ACC00470",
+    "DateID": 1765,
+    "Amount": 1411.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000623",
+    "AccountID": "ACC00345",
+    "DateID": 879,
+    "Amount": -438.47,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000624",
+    "AccountID": "ACC00220",
+    "DateID": 1703,
+    "Amount": -865.28,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000625",
+    "AccountID": "ACC00132",
+    "DateID": 1333,
+    "Amount": 3097.55,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000626",
+    "AccountID": "ACC00496",
+    "DateID": 1587,
+    "Amount": -911.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000627",
+    "AccountID": "ACC00155",
+    "DateID": 508,
+    "Amount": 1114.34,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000628",
+    "AccountID": "ACC00429",
+    "DateID": 54,
+    "Amount": 12964.22,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000629",
+    "AccountID": "ACC00444",
+    "DateID": 1376,
+    "Amount": 7553.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000630",
+    "AccountID": "ACC00271",
+    "DateID": 1030,
+    "Amount": 14957.39,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000631",
+    "AccountID": "ACC00121",
+    "DateID": 1796,
+    "Amount": 14775.83,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000632",
+    "AccountID": "ACC00105",
+    "DateID": 39,
+    "Amount": 10371.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000633",
+    "AccountID": "ACC00252",
+    "DateID": 1236,
+    "Amount": -2681.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000634",
+    "AccountID": "ACC00097",
+    "DateID": 65,
+    "Amount": 6653.82,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000635",
+    "AccountID": "ACC00441",
+    "DateID": 57,
+    "Amount": 10204.44,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000636",
+    "AccountID": "ACC00477",
+    "DateID": 305,
+    "Amount": -1607.6,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000637",
+    "AccountID": "ACC00447",
+    "DateID": 288,
+    "Amount": 9602.55,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000638",
+    "AccountID": "ACC00191",
+    "DateID": 1809,
+    "Amount": 5872.17,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000639",
+    "AccountID": "ACC00289",
+    "DateID": 1578,
+    "Amount": -2255.97,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000640",
+    "AccountID": "ACC00040",
+    "DateID": 1104,
+    "Amount": 8093.54,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000641",
+    "AccountID": "ACC00073",
+    "DateID": 1454,
+    "Amount": -2650.16,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000642",
+    "AccountID": "ACC00481",
+    "DateID": 742,
+    "Amount": 7429.34,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000643",
+    "AccountID": "ACC00326",
+    "DateID": 309,
+    "Amount": 3100.63,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000644",
+    "AccountID": "ACC00177",
+    "DateID": 1591,
+    "Amount": 4704.11,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000645",
+    "AccountID": "ACC00298",
+    "DateID": 451,
+    "Amount": 10039.27,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000646",
+    "AccountID": "ACC00091",
+    "DateID": 1406,
+    "Amount": 5606.2,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000647",
+    "AccountID": "ACC00143",
+    "DateID": 1222,
+    "Amount": -2827.12,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000648",
+    "AccountID": "ACC00203",
+    "DateID": 241,
+    "Amount": 13854.2,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000649",
+    "AccountID": "ACC00009",
+    "DateID": 914,
+    "Amount": 5609.86,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000650",
+    "AccountID": "ACC00277",
+    "DateID": 47,
+    "Amount": 13478.75,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000651",
+    "AccountID": "ACC00497",
+    "DateID": 1045,
+    "Amount": -1490.94,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000652",
+    "AccountID": "ACC00404",
+    "DateID": 397,
+    "Amount": 11590.65,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000653",
+    "AccountID": "ACC00439",
+    "DateID": 802,
+    "Amount": 13671.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000654",
+    "AccountID": "ACC00307",
+    "DateID": 1468,
+    "Amount": 6685.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000655",
+    "AccountID": "ACC00201",
+    "DateID": 1572,
+    "Amount": 10437.2,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000656",
+    "AccountID": "ACC00129",
+    "DateID": 1550,
+    "Amount": -1246.44,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000657",
+    "AccountID": "ACC00390",
+    "DateID": 1131,
+    "Amount": 10642.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000658",
+    "AccountID": "ACC00380",
+    "DateID": 936,
+    "Amount": 9860.02,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000659",
+    "AccountID": "ACC00366",
+    "DateID": 11,
+    "Amount": 8126.51,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000660",
+    "AccountID": "ACC00325",
+    "DateID": 930,
+    "Amount": 9692.36,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000661",
+    "AccountID": "ACC00130",
+    "DateID": 598,
+    "Amount": 7871.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000662",
+    "AccountID": "ACC00396",
+    "DateID": 307,
+    "Amount": -2712.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000663",
+    "AccountID": "ACC00358",
+    "DateID": 1533,
+    "Amount": 7497.16,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000664",
+    "AccountID": "ACC00050",
+    "DateID": 738,
+    "Amount": 43.49,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000665",
+    "AccountID": "ACC00379",
+    "DateID": 1646,
+    "Amount": 10330.52,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000666",
+    "AccountID": "ACC00077",
+    "DateID": 47,
+    "Amount": 3825.37,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000667",
+    "AccountID": "ACC00189",
+    "DateID": 236,
+    "Amount": 773.76,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000668",
+    "AccountID": "ACC00316",
+    "DateID": 1533,
+    "Amount": 3144.3,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000669",
+    "AccountID": "ACC00176",
+    "DateID": 1556,
+    "Amount": -64.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000670",
+    "AccountID": "ACC00321",
+    "DateID": 1588,
+    "Amount": 6523.5,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000671",
+    "AccountID": "ACC00481",
+    "DateID": 348,
+    "Amount": -2366.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000672",
+    "AccountID": "ACC00121",
+    "DateID": 1143,
+    "Amount": 7466.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000673",
+    "AccountID": "ACC00134",
+    "DateID": 1753,
+    "Amount": 8475.01,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000674",
+    "AccountID": "ACC00126",
+    "DateID": 1278,
+    "Amount": 3880.74,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000675",
+    "AccountID": "ACC00062",
+    "DateID": 539,
+    "Amount": -1248.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000676",
+    "AccountID": "ACC00223",
+    "DateID": 1653,
+    "Amount": 12316.64,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000677",
+    "AccountID": "ACC00181",
+    "DateID": 1327,
+    "Amount": -1616.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000678",
+    "AccountID": "ACC00167",
+    "DateID": 1414,
+    "Amount": 14867.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000679",
+    "AccountID": "ACC00402",
+    "DateID": 24,
+    "Amount": 7725.2,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000680",
+    "AccountID": "ACC00385",
+    "DateID": 1706,
+    "Amount": 5703.46,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000681",
+    "AccountID": "ACC00063",
+    "DateID": 648,
+    "Amount": 8934.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000682",
+    "AccountID": "ACC00262",
+    "DateID": 384,
+    "Amount": 4914.08,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000683",
+    "AccountID": "ACC00192",
+    "DateID": 333,
+    "Amount": 1223.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000684",
+    "AccountID": "ACC00153",
+    "DateID": 1691,
+    "Amount": 692.4,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000685",
+    "AccountID": "ACC00401",
+    "DateID": 751,
+    "Amount": 4180.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000686",
+    "AccountID": "ACC00365",
+    "DateID": 1812,
+    "Amount": 8246.26,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000687",
+    "AccountID": "ACC00044",
+    "DateID": 141,
+    "Amount": 7420.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000688",
+    "AccountID": "ACC00384",
+    "DateID": 424,
+    "Amount": 2834.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000689",
+    "AccountID": "ACC00033",
+    "DateID": 1223,
+    "Amount": 12166.67,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000690",
+    "AccountID": "ACC00175",
+    "DateID": 107,
+    "Amount": 14409.17,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000691",
+    "AccountID": "ACC00109",
+    "DateID": 825,
+    "Amount": 14405.91,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000692",
+    "AccountID": "ACC00316",
+    "DateID": 170,
+    "Amount": -2932.97,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000693",
+    "AccountID": "ACC00289",
+    "DateID": 856,
+    "Amount": -1684.28,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000694",
+    "AccountID": "ACC00314",
+    "DateID": 236,
+    "Amount": 8261.37,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000695",
+    "AccountID": "ACC00482",
+    "DateID": 1515,
+    "Amount": 4930.26,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000696",
+    "AccountID": "ACC00101",
+    "DateID": 1308,
+    "Amount": 820.57,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000697",
+    "AccountID": "ACC00247",
+    "DateID": 939,
+    "Amount": 12002.07,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000698",
+    "AccountID": "ACC00188",
+    "DateID": 1240,
+    "Amount": 8779.4,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000699",
+    "AccountID": "ACC00390",
+    "DateID": 1568,
+    "Amount": 14188.22,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000700",
+    "AccountID": "ACC00426",
+    "DateID": 752,
+    "Amount": 8505.59,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000701",
+    "AccountID": "ACC00162",
+    "DateID": 39,
+    "Amount": 12587.48,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000702",
+    "AccountID": "ACC00450",
+    "DateID": 620,
+    "Amount": 13469.71,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000703",
+    "AccountID": "ACC00330",
+    "DateID": 72,
+    "Amount": 3400.07,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000704",
+    "AccountID": "ACC00421",
+    "DateID": 763,
+    "Amount": 389.47,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000705",
+    "AccountID": "ACC00039",
+    "DateID": 1465,
+    "Amount": 6502.42,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000706",
+    "AccountID": "ACC00296",
+    "DateID": 809,
+    "Amount": -1752.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000707",
+    "AccountID": "ACC00449",
+    "DateID": 735,
+    "Amount": 14787.96,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000708",
+    "AccountID": "ACC00314",
+    "DateID": 263,
+    "Amount": 813.84,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000709",
+    "AccountID": "ACC00329",
+    "DateID": 380,
+    "Amount": 3480.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000710",
+    "AccountID": "ACC00052",
+    "DateID": 1238,
+    "Amount": -1155.16,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000711",
+    "AccountID": "ACC00124",
+    "DateID": 1105,
+    "Amount": 10207.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000712",
+    "AccountID": "ACC00318",
+    "DateID": 872,
+    "Amount": 5032.9,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000713",
+    "AccountID": "ACC00131",
+    "DateID": 1076,
+    "Amount": 7315.88,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000714",
+    "AccountID": "ACC00390",
+    "DateID": 1500,
+    "Amount": 6979.4,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000715",
+    "AccountID": "ACC00149",
+    "DateID": 263,
+    "Amount": -1308.98,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000716",
+    "AccountID": "ACC00398",
+    "DateID": 1505,
+    "Amount": 4608.26,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000717",
+    "AccountID": "ACC00031",
+    "DateID": 263,
+    "Amount": 758.95,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000718",
+    "AccountID": "ACC00101",
+    "DateID": 1492,
+    "Amount": 4146.06,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000719",
+    "AccountID": "ACC00008",
+    "DateID": 1257,
+    "Amount": -212.91,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000720",
+    "AccountID": "ACC00118",
+    "DateID": 190,
+    "Amount": 2500.96,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000721",
+    "AccountID": "ACC00263",
+    "DateID": 116,
+    "Amount": -2394.04,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000722",
+    "AccountID": "ACC00240",
+    "DateID": 1307,
+    "Amount": 6953.32,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000723",
+    "AccountID": "ACC00478",
+    "DateID": 386,
+    "Amount": -2342.48,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000724",
+    "AccountID": "ACC00287",
+    "DateID": 561,
+    "Amount": 4252.09,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000725",
+    "AccountID": "ACC00021",
+    "DateID": 1443,
+    "Amount": 13003.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000726",
+    "AccountID": "ACC00201",
+    "DateID": 1170,
+    "Amount": 2045.55,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000727",
+    "AccountID": "ACC00397",
+    "DateID": 730,
+    "Amount": 3434.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000728",
+    "AccountID": "ACC00449",
+    "DateID": 1256,
+    "Amount": 6079.74,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000729",
+    "AccountID": "ACC00482",
+    "DateID": 470,
+    "Amount": 516.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000730",
+    "AccountID": "ACC00318",
+    "DateID": 829,
+    "Amount": 5828.68,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000731",
+    "AccountID": "ACC00386",
+    "DateID": 183,
+    "Amount": 5590.45,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000732",
+    "AccountID": "ACC00483",
+    "DateID": 1203,
+    "Amount": 2238.38,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000733",
+    "AccountID": "ACC00296",
+    "DateID": 1600,
+    "Amount": 5273.44,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000734",
+    "AccountID": "ACC00316",
+    "DateID": 990,
+    "Amount": 11072.08,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000735",
+    "AccountID": "ACC00463",
+    "DateID": 724,
+    "Amount": 7718.58,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000736",
+    "AccountID": "ACC00066",
+    "DateID": 1779,
+    "Amount": 768.79,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000737",
+    "AccountID": "ACC00186",
+    "DateID": 156,
+    "Amount": 1311.56,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000738",
+    "AccountID": "ACC00068",
+    "DateID": 1291,
+    "Amount": 13630.47,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000739",
+    "AccountID": "ACC00402",
+    "DateID": 1662,
+    "Amount": -1902.16,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000740",
+    "AccountID": "ACC00462",
+    "DateID": 829,
+    "Amount": 7197.16,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000741",
+    "AccountID": "ACC00052",
+    "DateID": 957,
+    "Amount": 7046.93,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000742",
+    "AccountID": "ACC00384",
+    "DateID": 1655,
+    "Amount": 1830.13,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000743",
+    "AccountID": "ACC00064",
+    "DateID": 1274,
+    "Amount": 1466.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000744",
+    "AccountID": "ACC00175",
+    "DateID": 122,
+    "Amount": 10535.83,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000745",
+    "AccountID": "ACC00373",
+    "DateID": 444,
+    "Amount": 825.41,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000746",
+    "AccountID": "ACC00017",
+    "DateID": 1478,
+    "Amount": 13731.44,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000747",
+    "AccountID": "ACC00288",
+    "DateID": 555,
+    "Amount": 12476.78,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000748",
+    "AccountID": "ACC00155",
+    "DateID": 1000,
+    "Amount": 8273.8,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000749",
+    "AccountID": "ACC00104",
+    "DateID": 1402,
+    "Amount": 79.71,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000750",
+    "AccountID": "ACC00133",
+    "DateID": 1419,
+    "Amount": 4726.08,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000751",
+    "AccountID": "ACC00197",
+    "DateID": 1608,
+    "Amount": 4326.63,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000752",
+    "AccountID": "ACC00115",
+    "DateID": 419,
+    "Amount": 10572.68,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000753",
+    "AccountID": "ACC00419",
+    "DateID": 1016,
+    "Amount": 10077.2,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000754",
+    "AccountID": "ACC00206",
+    "DateID": 301,
+    "Amount": 10437.36,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000755",
+    "AccountID": "ACC00113",
+    "DateID": 83,
+    "Amount": 10188.56,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000756",
+    "AccountID": "ACC00238",
+    "DateID": 1325,
+    "Amount": 9120.64,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000757",
+    "AccountID": "ACC00373",
+    "DateID": 1101,
+    "Amount": -2289.34,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000758",
+    "AccountID": "ACC00194",
+    "DateID": 1075,
+    "Amount": 1255.98,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000759",
+    "AccountID": "ACC00118",
+    "DateID": 859,
+    "Amount": 13494.04,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000760",
+    "AccountID": "ACC00106",
+    "DateID": 142,
+    "Amount": -414.73,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000761",
+    "AccountID": "ACC00213",
+    "DateID": 1090,
+    "Amount": 4282.86,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000762",
+    "AccountID": "ACC00081",
+    "DateID": 256,
+    "Amount": 9619.78,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000763",
+    "AccountID": "ACC00183",
+    "DateID": 880,
+    "Amount": 12053.77,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000764",
+    "AccountID": "ACC00445",
+    "DateID": 4,
+    "Amount": 9013.02,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000765",
+    "AccountID": "ACC00293",
+    "DateID": 915,
+    "Amount": -36.2,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000766",
+    "AccountID": "ACC00279",
+    "DateID": 1327,
+    "Amount": 3308.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000767",
+    "AccountID": "ACC00272",
+    "DateID": 367,
+    "Amount": 5915.45,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000768",
+    "AccountID": "ACC00148",
+    "DateID": 862,
+    "Amount": 8639.0,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000769",
+    "AccountID": "ACC00266",
+    "DateID": 744,
+    "Amount": 8043.25,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000770",
+    "AccountID": "ACC00483",
+    "DateID": 1118,
+    "Amount": 10121.15,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000771",
+    "AccountID": "ACC00417",
+    "DateID": 603,
+    "Amount": -2497.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000772",
+    "AccountID": "ACC00449",
+    "DateID": 1425,
+    "Amount": 9689.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000773",
+    "AccountID": "ACC00460",
+    "DateID": 1308,
+    "Amount": 8145.39,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000774",
+    "AccountID": "ACC00456",
+    "DateID": 1268,
+    "Amount": -1263.65,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000775",
+    "AccountID": "ACC00076",
+    "DateID": 1319,
+    "Amount": 10444.1,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000776",
+    "AccountID": "ACC00079",
+    "DateID": 1545,
+    "Amount": 8697.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000777",
+    "AccountID": "ACC00116",
+    "DateID": 293,
+    "Amount": 4652.91,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000778",
+    "AccountID": "ACC00186",
+    "DateID": 1682,
+    "Amount": 11960.04,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000779",
+    "AccountID": "ACC00290",
+    "DateID": 1730,
+    "Amount": 7603.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000780",
+    "AccountID": "ACC00213",
+    "DateID": 1292,
+    "Amount": 12451.78,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000781",
+    "AccountID": "ACC00424",
+    "DateID": 1530,
+    "Amount": 10576.53,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000782",
+    "AccountID": "ACC00335",
+    "DateID": 878,
+    "Amount": 1004.52,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000783",
+    "AccountID": "ACC00045",
+    "DateID": 243,
+    "Amount": 6785.77,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000784",
+    "AccountID": "ACC00432",
+    "DateID": 981,
+    "Amount": 632.71,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000785",
+    "AccountID": "ACC00420",
+    "DateID": 1819,
+    "Amount": 4074.41,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000786",
+    "AccountID": "ACC00498",
+    "DateID": 1321,
+    "Amount": 14539.72,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000787",
+    "AccountID": "ACC00298",
+    "DateID": 1794,
+    "Amount": 8979.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000788",
+    "AccountID": "ACC00446",
+    "DateID": 555,
+    "Amount": 14501.9,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000789",
+    "AccountID": "ACC00393",
+    "DateID": 850,
+    "Amount": 1529.73,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000790",
+    "AccountID": "ACC00473",
+    "DateID": 697,
+    "Amount": 2864.67,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000791",
+    "AccountID": "ACC00457",
+    "DateID": 817,
+    "Amount": 14876.3,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000792",
+    "AccountID": "ACC00065",
+    "DateID": 310,
+    "Amount": -2824.31,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000793",
+    "AccountID": "ACC00439",
+    "DateID": 450,
+    "Amount": -394.57,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000794",
+    "AccountID": "ACC00007",
+    "DateID": 544,
+    "Amount": 11620.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000795",
+    "AccountID": "ACC00404",
+    "DateID": 901,
+    "Amount": 506.92,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000796",
+    "AccountID": "ACC00025",
+    "DateID": 904,
+    "Amount": 8603.29,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000797",
+    "AccountID": "ACC00133",
+    "DateID": 436,
+    "Amount": 11607.33,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000798",
+    "AccountID": "ACC00462",
+    "DateID": 1098,
+    "Amount": 1540.88,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000799",
+    "AccountID": "ACC00225",
+    "DateID": 876,
+    "Amount": 5080.97,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000800",
+    "AccountID": "ACC00427",
+    "DateID": 337,
+    "Amount": 1330.39,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000801",
+    "AccountID": "ACC00358",
+    "DateID": 168,
+    "Amount": -1372.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000802",
+    "AccountID": "ACC00050",
+    "DateID": 1352,
+    "Amount": 3561.15,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000803",
+    "AccountID": "ACC00159",
+    "DateID": 6,
+    "Amount": 785.81,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000804",
+    "AccountID": "ACC00129",
+    "DateID": 698,
+    "Amount": 14041.31,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000805",
+    "AccountID": "ACC00089",
+    "DateID": 1553,
+    "Amount": 7416.42,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000806",
+    "AccountID": "ACC00308",
+    "DateID": 1582,
+    "Amount": 2798.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000807",
+    "AccountID": "ACC00462",
+    "DateID": 1525,
+    "Amount": 4423.85,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000808",
+    "AccountID": "ACC00118",
+    "DateID": 1031,
+    "Amount": 7722.59,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000809",
+    "AccountID": "ACC00302",
+    "DateID": 808,
+    "Amount": 12955.42,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000810",
+    "AccountID": "ACC00435",
+    "DateID": 1290,
+    "Amount": 14181.31,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000811",
+    "AccountID": "ACC00436",
+    "DateID": 1056,
+    "Amount": 3983.54,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000812",
+    "AccountID": "ACC00360",
+    "DateID": 178,
+    "Amount": 6316.57,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000813",
+    "AccountID": "ACC00413",
+    "DateID": 683,
+    "Amount": 5072.04,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000814",
+    "AccountID": "ACC00484",
+    "DateID": 1071,
+    "Amount": 7096.61,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000815",
+    "AccountID": "ACC00032",
+    "DateID": 538,
+    "Amount": 3062.27,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000816",
+    "AccountID": "ACC00239",
+    "DateID": 1631,
+    "Amount": 1585.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000817",
+    "AccountID": "ACC00427",
+    "DateID": 1810,
+    "Amount": -33.9,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000818",
+    "AccountID": "ACC00108",
+    "DateID": 1000,
+    "Amount": 3173.36,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000819",
+    "AccountID": "ACC00381",
+    "DateID": 694,
+    "Amount": 1365.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000820",
+    "AccountID": "ACC00033",
+    "DateID": 397,
+    "Amount": 7088.3,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000821",
+    "AccountID": "ACC00233",
+    "DateID": 1727,
+    "Amount": 12200.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000822",
+    "AccountID": "ACC00057",
+    "DateID": 245,
+    "Amount": 5956.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000823",
+    "AccountID": "ACC00445",
+    "DateID": 408,
+    "Amount": 7727.47,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000824",
+    "AccountID": "ACC00321",
+    "DateID": 1076,
+    "Amount": -2704.47,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000825",
+    "AccountID": "ACC00408",
+    "DateID": 1111,
+    "Amount": 9976.97,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000826",
+    "AccountID": "ACC00060",
+    "DateID": 460,
+    "Amount": 5107.05,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000827",
+    "AccountID": "ACC00360",
+    "DateID": 404,
+    "Amount": 5514.91,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000828",
+    "AccountID": "ACC00444",
+    "DateID": 1093,
+    "Amount": -787.01,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000829",
+    "AccountID": "ACC00486",
+    "DateID": 1777,
+    "Amount": 1769.35,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000830",
+    "AccountID": "ACC00418",
+    "DateID": 892,
+    "Amount": 8965.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000831",
+    "AccountID": "ACC00118",
+    "DateID": 904,
+    "Amount": 2509.12,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000832",
+    "AccountID": "ACC00412",
+    "DateID": 445,
+    "Amount": 3999.3,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000833",
+    "AccountID": "ACC00389",
+    "DateID": 1517,
+    "Amount": 14465.15,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000834",
+    "AccountID": "ACC00435",
+    "DateID": 1224,
+    "Amount": 1167.01,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000835",
+    "AccountID": "ACC00008",
+    "DateID": 49,
+    "Amount": 5906.74,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000836",
+    "AccountID": "ACC00162",
+    "DateID": 110,
+    "Amount": 8089.15,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000837",
+    "AccountID": "ACC00168",
+    "DateID": 992,
+    "Amount": 7514.76,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000838",
+    "AccountID": "ACC00443",
+    "DateID": 118,
+    "Amount": -2144.8,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000839",
+    "AccountID": "ACC00133",
+    "DateID": 1027,
+    "Amount": 5006.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000840",
+    "AccountID": "ACC00091",
+    "DateID": 262,
+    "Amount": 12964.76,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000841",
+    "AccountID": "ACC00216",
+    "DateID": 1097,
+    "Amount": 236.49,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000842",
+    "AccountID": "ACC00384",
+    "DateID": 226,
+    "Amount": 699.86,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000843",
+    "AccountID": "ACC00176",
+    "DateID": 1634,
+    "Amount": 4447.19,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000844",
+    "AccountID": "ACC00181",
+    "DateID": 1121,
+    "Amount": 6498.43,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000845",
+    "AccountID": "ACC00327",
+    "DateID": 1571,
+    "Amount": 1102.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000846",
+    "AccountID": "ACC00021",
+    "DateID": 728,
+    "Amount": 4082.62,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000847",
+    "AccountID": "ACC00202",
+    "DateID": 663,
+    "Amount": 11582.1,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000848",
+    "AccountID": "ACC00213",
+    "DateID": 1262,
+    "Amount": 14152.73,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000849",
+    "AccountID": "ACC00291",
+    "DateID": 1211,
+    "Amount": -1918.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000850",
+    "AccountID": "ACC00038",
+    "DateID": 1797,
+    "Amount": 9068.54,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000851",
+    "AccountID": "ACC00469",
+    "DateID": 624,
+    "Amount": 9335.46,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000852",
+    "AccountID": "ACC00245",
+    "DateID": 421,
+    "Amount": 12456.77,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000853",
+    "AccountID": "ACC00216",
+    "DateID": 701,
+    "Amount": 4962.57,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000854",
+    "AccountID": "ACC00362",
+    "DateID": 1461,
+    "Amount": 2763.72,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000855",
+    "AccountID": "ACC00442",
+    "DateID": 925,
+    "Amount": 12997.91,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000856",
+    "AccountID": "ACC00154",
+    "DateID": 438,
+    "Amount": 9844.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000857",
+    "AccountID": "ACC00412",
+    "DateID": 433,
+    "Amount": 272.41,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000858",
+    "AccountID": "ACC00259",
+    "DateID": 1559,
+    "Amount": -18.45,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000859",
+    "AccountID": "ACC00103",
+    "DateID": 1807,
+    "Amount": 1974.41,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000860",
+    "AccountID": "ACC00008",
+    "DateID": 463,
+    "Amount": 487.22,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000861",
+    "AccountID": "ACC00354",
+    "DateID": 75,
+    "Amount": 11461.98,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000862",
+    "AccountID": "ACC00099",
+    "DateID": 614,
+    "Amount": 2759.46,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000863",
+    "AccountID": "ACC00148",
+    "DateID": 1620,
+    "Amount": 14609.89,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000864",
+    "AccountID": "ACC00296",
+    "DateID": 1148,
+    "Amount": 12171.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000865",
+    "AccountID": "ACC00257",
+    "DateID": 44,
+    "Amount": 8605.93,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000866",
+    "AccountID": "ACC00435",
+    "DateID": 80,
+    "Amount": -2931.63,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000867",
+    "AccountID": "ACC00126",
+    "DateID": 199,
+    "Amount": 8860.91,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000868",
+    "AccountID": "ACC00333",
+    "DateID": 1739,
+    "Amount": 14226.96,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000869",
+    "AccountID": "ACC00383",
+    "DateID": 406,
+    "Amount": 9220.51,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000870",
+    "AccountID": "ACC00026",
+    "DateID": 1733,
+    "Amount": -99.11,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000871",
+    "AccountID": "ACC00448",
+    "DateID": 327,
+    "Amount": 14881.91,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000872",
+    "AccountID": "ACC00424",
+    "DateID": 1762,
+    "Amount": 4966.37,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000873",
+    "AccountID": "ACC00318",
+    "DateID": 233,
+    "Amount": 10442.45,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000874",
+    "AccountID": "ACC00330",
+    "DateID": 1377,
+    "Amount": 2679.5,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000875",
+    "AccountID": "ACC00222",
+    "DateID": 853,
+    "Amount": -609.49,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000876",
+    "AccountID": "ACC00487",
+    "DateID": 417,
+    "Amount": -256.96,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000877",
+    "AccountID": "ACC00359",
+    "DateID": 1789,
+    "Amount": 11888.36,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000878",
+    "AccountID": "ACC00490",
+    "DateID": 1671,
+    "Amount": 9830.34,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000879",
+    "AccountID": "ACC00232",
+    "DateID": 966,
+    "Amount": 2414.41,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000880",
+    "AccountID": "ACC00415",
+    "DateID": 594,
+    "Amount": 9614.36,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000881",
+    "AccountID": "ACC00462",
+    "DateID": 30,
+    "Amount": -716.86,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000882",
+    "AccountID": "ACC00460",
+    "DateID": 1121,
+    "Amount": -180.52,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000883",
+    "AccountID": "ACC00370",
+    "DateID": 797,
+    "Amount": 8018.98,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000884",
+    "AccountID": "ACC00128",
+    "DateID": 198,
+    "Amount": 13667.3,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000885",
+    "AccountID": "ACC00241",
+    "DateID": 986,
+    "Amount": 2097.46,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000886",
+    "AccountID": "ACC00457",
+    "DateID": 1455,
+    "Amount": 3520.4,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000887",
+    "AccountID": "ACC00118",
+    "DateID": 692,
+    "Amount": 10586.7,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000888",
+    "AccountID": "ACC00262",
+    "DateID": 1042,
+    "Amount": 10544.29,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000889",
+    "AccountID": "ACC00212",
+    "DateID": 304,
+    "Amount": 11269.41,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000890",
+    "AccountID": "ACC00394",
+    "DateID": 726,
+    "Amount": 4326.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000891",
+    "AccountID": "ACC00486",
+    "DateID": 1670,
+    "Amount": 2939.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000892",
+    "AccountID": "ACC00409",
+    "DateID": 675,
+    "Amount": -548.98,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000893",
+    "AccountID": "ACC00180",
+    "DateID": 219,
+    "Amount": 8989.31,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000894",
+    "AccountID": "ACC00394",
+    "DateID": 102,
+    "Amount": -2134.67,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000895",
+    "AccountID": "ACC00377",
+    "DateID": 838,
+    "Amount": 7131.78,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000896",
+    "AccountID": "ACC00102",
+    "DateID": 50,
+    "Amount": 4448.33,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000897",
+    "AccountID": "ACC00287",
+    "DateID": 654,
+    "Amount": 13318.03,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000898",
+    "AccountID": "ACC00234",
+    "DateID": 1309,
+    "Amount": 3549.48,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000899",
+    "AccountID": "ACC00407",
+    "DateID": 404,
+    "Amount": 7719.01,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000900",
+    "AccountID": "ACC00115",
+    "DateID": 553,
+    "Amount": 5033.51,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000901",
+    "AccountID": "ACC00480",
+    "DateID": 1160,
+    "Amount": 11270.65,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000902",
+    "AccountID": "ACC00048",
+    "DateID": 203,
+    "Amount": -1067.42,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000903",
+    "AccountID": "ACC00008",
+    "DateID": 906,
+    "Amount": -2170.33,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000904",
+    "AccountID": "ACC00116",
+    "DateID": 887,
+    "Amount": 6597.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000905",
+    "AccountID": "ACC00066",
+    "DateID": 1290,
+    "Amount": 13887.27,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000906",
+    "AccountID": "ACC00306",
+    "DateID": 1231,
+    "Amount": -106.09,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000907",
+    "AccountID": "ACC00115",
+    "DateID": 210,
+    "Amount": 8218.82,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000908",
+    "AccountID": "ACC00133",
+    "DateID": 86,
+    "Amount": 590.45,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000909",
+    "AccountID": "ACC00459",
+    "DateID": 22,
+    "Amount": 10861.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000910",
+    "AccountID": "ACC00387",
+    "DateID": 1562,
+    "Amount": 10112.3,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000911",
+    "AccountID": "ACC00073",
+    "DateID": 1715,
+    "Amount": 11085.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000912",
+    "AccountID": "ACC00321",
+    "DateID": 461,
+    "Amount": 13975.02,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000913",
+    "AccountID": "ACC00020",
+    "DateID": 349,
+    "Amount": 1404.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000914",
+    "AccountID": "ACC00313",
+    "DateID": 166,
+    "Amount": -1120.35,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000915",
+    "AccountID": "ACC00071",
+    "DateID": 1233,
+    "Amount": -2758.3,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000916",
+    "AccountID": "ACC00282",
+    "DateID": 1118,
+    "Amount": 1319.07,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000917",
+    "AccountID": "ACC00422",
+    "DateID": 775,
+    "Amount": 5600.24,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000918",
+    "AccountID": "ACC00439",
+    "DateID": 659,
+    "Amount": 6013.75,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000919",
+    "AccountID": "ACC00257",
+    "DateID": 277,
+    "Amount": 812.86,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000920",
+    "AccountID": "ACC00087",
+    "DateID": 978,
+    "Amount": 2770.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000921",
+    "AccountID": "ACC00002",
+    "DateID": 1509,
+    "Amount": 7558.51,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000922",
+    "AccountID": "ACC00162",
+    "DateID": 193,
+    "Amount": 5045.63,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000923",
+    "AccountID": "ACC00353",
+    "DateID": 461,
+    "Amount": 4992.61,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000924",
+    "AccountID": "ACC00126",
+    "DateID": 479,
+    "Amount": 10074.01,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000925",
+    "AccountID": "ACC00187",
+    "DateID": 246,
+    "Amount": 1236.42,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000926",
+    "AccountID": "ACC00296",
+    "DateID": 1253,
+    "Amount": 5285.13,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000927",
+    "AccountID": "ACC00481",
+    "DateID": 652,
+    "Amount": 5972.72,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000928",
+    "AccountID": "ACC00103",
+    "DateID": 467,
+    "Amount": -204.92,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000929",
+    "AccountID": "ACC00069",
+    "DateID": 426,
+    "Amount": 7502.6,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000930",
+    "AccountID": "ACC00422",
+    "DateID": 524,
+    "Amount": -1565.4,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000931",
+    "AccountID": "ACC00112",
+    "DateID": 538,
+    "Amount": 5367.4,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000932",
+    "AccountID": "ACC00096",
+    "DateID": 965,
+    "Amount": 10898.9,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000933",
+    "AccountID": "ACC00383",
+    "DateID": 1812,
+    "Amount": 12662.14,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000934",
+    "AccountID": "ACC00483",
+    "DateID": 171,
+    "Amount": 134.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000935",
+    "AccountID": "ACC00091",
+    "DateID": 709,
+    "Amount": 3163.5,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000936",
+    "AccountID": "ACC00334",
+    "DateID": 1248,
+    "Amount": -431.42,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000937",
+    "AccountID": "ACC00394",
+    "DateID": 1705,
+    "Amount": 4098.5,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000938",
+    "AccountID": "ACC00397",
+    "DateID": 1074,
+    "Amount": 8901.26,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000939",
+    "AccountID": "ACC00094",
+    "DateID": 1463,
+    "Amount": -637.12,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000940",
+    "AccountID": "ACC00002",
+    "DateID": 1716,
+    "Amount": 9513.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000941",
+    "AccountID": "ACC00059",
+    "DateID": 1126,
+    "Amount": 11340.15,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000942",
+    "AccountID": "ACC00299",
+    "DateID": 174,
+    "Amount": 4078.95,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000943",
+    "AccountID": "ACC00342",
+    "DateID": 1392,
+    "Amount": -226.68,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000944",
+    "AccountID": "ACC00257",
+    "DateID": 126,
+    "Amount": -1502.91,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000945",
+    "AccountID": "ACC00269",
+    "DateID": 266,
+    "Amount": -553.79,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000946",
+    "AccountID": "ACC00200",
+    "DateID": 1169,
+    "Amount": 14622.03,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000947",
+    "AccountID": "ACC00373",
+    "DateID": 43,
+    "Amount": 9611.92,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000948",
+    "AccountID": "ACC00306",
+    "DateID": 1775,
+    "Amount": 2952.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000949",
+    "AccountID": "ACC00500",
+    "DateID": 1443,
+    "Amount": 10601.2,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000950",
+    "AccountID": "ACC00064",
+    "DateID": 904,
+    "Amount": -849.66,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000951",
+    "AccountID": "ACC00141",
+    "DateID": 1334,
+    "Amount": 10739.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000952",
+    "AccountID": "ACC00385",
+    "DateID": 1345,
+    "Amount": 1883.02,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000953",
+    "AccountID": "ACC00444",
+    "DateID": 1701,
+    "Amount": 10796.28,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000954",
+    "AccountID": "ACC00216",
+    "DateID": 1069,
+    "Amount": 14202.15,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000955",
+    "AccountID": "ACC00279",
+    "DateID": 658,
+    "Amount": 4794.04,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000956",
+    "AccountID": "ACC00017",
+    "DateID": 251,
+    "Amount": 8628.93,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000957",
+    "AccountID": "ACC00176",
+    "DateID": 329,
+    "Amount": 12781.27,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000958",
+    "AccountID": "ACC00296",
+    "DateID": 953,
+    "Amount": -1017.47,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000959",
+    "AccountID": "ACC00032",
+    "DateID": 134,
+    "Amount": 7988.08,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000960",
+    "AccountID": "ACC00373",
+    "DateID": 292,
+    "Amount": 2034.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000961",
+    "AccountID": "ACC00065",
+    "DateID": 1745,
+    "Amount": 4220.55,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000962",
+    "AccountID": "ACC00275",
+    "DateID": 1764,
+    "Amount": 5074.21,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000963",
+    "AccountID": "ACC00204",
+    "DateID": 216,
+    "Amount": 2408.2,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000964",
+    "AccountID": "ACC00445",
+    "DateID": 405,
+    "Amount": -2707.62,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000965",
+    "AccountID": "ACC00355",
+    "DateID": 1265,
+    "Amount": 10189.12,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000966",
+    "AccountID": "ACC00466",
+    "DateID": 1514,
+    "Amount": -578.39,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000967",
+    "AccountID": "ACC00053",
+    "DateID": 859,
+    "Amount": 5742.59,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000968",
+    "AccountID": "ACC00127",
+    "DateID": 1492,
+    "Amount": 4004.38,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000969",
+    "AccountID": "ACC00481",
+    "DateID": 1142,
+    "Amount": 11440.55,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000970",
+    "AccountID": "ACC00257",
+    "DateID": 1014,
+    "Amount": 14942.45,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000971",
+    "AccountID": "ACC00109",
+    "DateID": 1411,
+    "Amount": 8566.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000972",
+    "AccountID": "ACC00445",
+    "DateID": 1402,
+    "Amount": 7872.52,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000973",
+    "AccountID": "ACC00057",
+    "DateID": 1309,
+    "Amount": 8045.27,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000974",
+    "AccountID": "ACC00444",
+    "DateID": 1785,
+    "Amount": 6488.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000975",
+    "AccountID": "ACC00290",
+    "DateID": 921,
+    "Amount": -2576.99,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000976",
+    "AccountID": "ACC00183",
+    "DateID": 1628,
+    "Amount": 10496.62,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000977",
+    "AccountID": "ACC00272",
+    "DateID": 1442,
+    "Amount": 6659.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000978",
+    "AccountID": "ACC00177",
+    "DateID": 1479,
+    "Amount": 998.12,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000979",
+    "AccountID": "ACC00275",
+    "DateID": 106,
+    "Amount": 1122.11,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000980",
+    "AccountID": "ACC00112",
+    "DateID": 1124,
+    "Amount": 10537.33,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000981",
+    "AccountID": "ACC00249",
+    "DateID": 1338,
+    "Amount": 5434.99,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000982",
+    "AccountID": "ACC00074",
+    "DateID": 377,
+    "Amount": 13006.7,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000983",
+    "AccountID": "ACC00020",
+    "DateID": 451,
+    "Amount": -2534.69,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000984",
+    "AccountID": "ACC00223",
+    "DateID": 1770,
+    "Amount": 8288.92,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000985",
+    "AccountID": "ACC00030",
+    "DateID": 1769,
+    "Amount": 6901.9,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000986",
+    "AccountID": "ACC00355",
+    "DateID": 1349,
+    "Amount": 10720.44,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000987",
+    "AccountID": "ACC00386",
+    "DateID": 704,
+    "Amount": -2234.26,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000988",
+    "AccountID": "ACC00454",
+    "DateID": 210,
+    "Amount": 3051.95,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000989",
+    "AccountID": "ACC00255",
+    "DateID": 390,
+    "Amount": 8911.66,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000990",
+    "AccountID": "ACC00381",
+    "DateID": 1777,
+    "Amount": 1707.77,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000991",
+    "AccountID": "ACC00178",
+    "DateID": 666,
+    "Amount": -2371.75,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000992",
+    "AccountID": "ACC00434",
+    "DateID": 357,
+    "Amount": -742.58,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000993",
+    "AccountID": "ACC00051",
+    "DateID": 1646,
+    "Amount": 2152.86,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000994",
+    "AccountID": "ACC00362",
+    "DateID": 435,
+    "Amount": 10597.91,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS000995",
+    "AccountID": "ACC00384",
+    "DateID": 658,
+    "Amount": 6574.71,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000996",
+    "AccountID": "ACC00489",
+    "DateID": 1099,
+    "Amount": 8490.09,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS000997",
+    "AccountID": "ACC00150",
+    "DateID": 1757,
+    "Amount": 1386.87,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS000998",
+    "AccountID": "ACC00133",
+    "DateID": 1715,
+    "Amount": -1390.39,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS000999",
+    "AccountID": "ACC00212",
+    "DateID": 1569,
+    "Amount": 9415.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001000",
+    "AccountID": "ACC00443",
+    "DateID": 91,
+    "Amount": 7512.38,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001001",
+    "AccountID": "ACC00203",
+    "DateID": 1579,
+    "Amount": 12367.68,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001002",
+    "AccountID": "ACC00297",
+    "DateID": 1437,
+    "Amount": 7323.96,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001003",
+    "AccountID": "ACC00449",
+    "DateID": 717,
+    "Amount": 623.98,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001004",
+    "AccountID": "ACC00117",
+    "DateID": 65,
+    "Amount": 11609.96,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001005",
+    "AccountID": "ACC00395",
+    "DateID": 797,
+    "Amount": 6738.34,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001006",
+    "AccountID": "ACC00363",
+    "DateID": 1134,
+    "Amount": 12534.27,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001007",
+    "AccountID": "ACC00177",
+    "DateID": 37,
+    "Amount": 2058.66,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001008",
+    "AccountID": "ACC00402",
+    "DateID": 1196,
+    "Amount": 10564.77,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001009",
+    "AccountID": "ACC00040",
+    "DateID": 1023,
+    "Amount": 2036.13,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001010",
+    "AccountID": "ACC00039",
+    "DateID": 1572,
+    "Amount": -875.92,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001011",
+    "AccountID": "ACC00162",
+    "DateID": 493,
+    "Amount": 11201.98,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001012",
+    "AccountID": "ACC00120",
+    "DateID": 1381,
+    "Amount": 13273.69,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001013",
+    "AccountID": "ACC00052",
+    "DateID": 976,
+    "Amount": 2370.89,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001014",
+    "AccountID": "ACC00380",
+    "DateID": 1495,
+    "Amount": 14297.14,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001015",
+    "AccountID": "ACC00203",
+    "DateID": 329,
+    "Amount": 10150.02,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001016",
+    "AccountID": "ACC00414",
+    "DateID": 1751,
+    "Amount": 14383.78,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001017",
+    "AccountID": "ACC00050",
+    "DateID": 671,
+    "Amount": -2364.35,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001018",
+    "AccountID": "ACC00322",
+    "DateID": 1096,
+    "Amount": 7970.95,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001019",
+    "AccountID": "ACC00167",
+    "DateID": 229,
+    "Amount": 11109.06,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001020",
+    "AccountID": "ACC00059",
+    "DateID": 1122,
+    "Amount": -1339.8,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001021",
+    "AccountID": "ACC00122",
+    "DateID": 1786,
+    "Amount": 7359.66,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001022",
+    "AccountID": "ACC00483",
+    "DateID": 251,
+    "Amount": -2180.09,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001023",
+    "AccountID": "ACC00288",
+    "DateID": 1386,
+    "Amount": 11865.56,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001024",
+    "AccountID": "ACC00024",
+    "DateID": 1718,
+    "Amount": 8963.82,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001025",
+    "AccountID": "ACC00458",
+    "DateID": 1003,
+    "Amount": 2613.19,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001026",
+    "AccountID": "ACC00147",
+    "DateID": 1427,
+    "Amount": -374.8,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001027",
+    "AccountID": "ACC00409",
+    "DateID": 658,
+    "Amount": 1143.61,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001028",
+    "AccountID": "ACC00101",
+    "DateID": 273,
+    "Amount": 13739.79,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001029",
+    "AccountID": "ACC00440",
+    "DateID": 140,
+    "Amount": 13991.29,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001030",
+    "AccountID": "ACC00320",
+    "DateID": 1216,
+    "Amount": 8405.77,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001031",
+    "AccountID": "ACC00033",
+    "DateID": 1711,
+    "Amount": 5471.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001032",
+    "AccountID": "ACC00421",
+    "DateID": 1441,
+    "Amount": 632.39,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001033",
+    "AccountID": "ACC00122",
+    "DateID": 1488,
+    "Amount": 6817.79,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001034",
+    "AccountID": "ACC00488",
+    "DateID": 966,
+    "Amount": 4724.37,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001035",
+    "AccountID": "ACC00182",
+    "DateID": 1206,
+    "Amount": 2529.88,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001036",
+    "AccountID": "ACC00268",
+    "DateID": 726,
+    "Amount": 10687.36,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001037",
+    "AccountID": "ACC00292",
+    "DateID": 301,
+    "Amount": 5673.28,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001038",
+    "AccountID": "ACC00386",
+    "DateID": 214,
+    "Amount": 3197.52,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001039",
+    "AccountID": "ACC00442",
+    "DateID": 446,
+    "Amount": 9028.24,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001040",
+    "AccountID": "ACC00379",
+    "DateID": 1554,
+    "Amount": 9536.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001041",
+    "AccountID": "ACC00175",
+    "DateID": 284,
+    "Amount": -2641.61,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001042",
+    "AccountID": "ACC00154",
+    "DateID": 1079,
+    "Amount": 4430.18,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001043",
+    "AccountID": "ACC00213",
+    "DateID": 274,
+    "Amount": -2871.42,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001044",
+    "AccountID": "ACC00447",
+    "DateID": 1227,
+    "Amount": 11382.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001045",
+    "AccountID": "ACC00013",
+    "DateID": 442,
+    "Amount": -1594.46,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001046",
+    "AccountID": "ACC00204",
+    "DateID": 1085,
+    "Amount": 13399.45,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001047",
+    "AccountID": "ACC00421",
+    "DateID": 428,
+    "Amount": 12669.65,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001048",
+    "AccountID": "ACC00072",
+    "DateID": 360,
+    "Amount": -1815.79,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001049",
+    "AccountID": "ACC00220",
+    "DateID": 852,
+    "Amount": 2602.56,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001050",
+    "AccountID": "ACC00063",
+    "DateID": 1321,
+    "Amount": 413.38,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001051",
+    "AccountID": "ACC00012",
+    "DateID": 1329,
+    "Amount": 148.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001052",
+    "AccountID": "ACC00200",
+    "DateID": 1064,
+    "Amount": 11354.4,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001053",
+    "AccountID": "ACC00012",
+    "DateID": 1375,
+    "Amount": -1743.91,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001054",
+    "AccountID": "ACC00141",
+    "DateID": 228,
+    "Amount": 10794.44,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001055",
+    "AccountID": "ACC00026",
+    "DateID": 1178,
+    "Amount": -2366.09,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001056",
+    "AccountID": "ACC00354",
+    "DateID": 328,
+    "Amount": 12822.66,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001057",
+    "AccountID": "ACC00106",
+    "DateID": 223,
+    "Amount": 14957.32,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001058",
+    "AccountID": "ACC00451",
+    "DateID": 1235,
+    "Amount": 6682.83,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001059",
+    "AccountID": "ACC00055",
+    "DateID": 469,
+    "Amount": 9603.39,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001060",
+    "AccountID": "ACC00272",
+    "DateID": 1420,
+    "Amount": 6047.82,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001061",
+    "AccountID": "ACC00048",
+    "DateID": 950,
+    "Amount": 13575.88,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001062",
+    "AccountID": "ACC00362",
+    "DateID": 248,
+    "Amount": 2713.7,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001063",
+    "AccountID": "ACC00175",
+    "DateID": 515,
+    "Amount": -2385.05,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001064",
+    "AccountID": "ACC00352",
+    "DateID": 1136,
+    "Amount": 5962.99,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001065",
+    "AccountID": "ACC00265",
+    "DateID": 1540,
+    "Amount": 4650.39,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001066",
+    "AccountID": "ACC00493",
+    "DateID": 1743,
+    "Amount": -996.07,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001067",
+    "AccountID": "ACC00312",
+    "DateID": 1350,
+    "Amount": 12840.97,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001068",
+    "AccountID": "ACC00368",
+    "DateID": 50,
+    "Amount": 1039.84,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001069",
+    "AccountID": "ACC00035",
+    "DateID": 1306,
+    "Amount": 11193.24,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001070",
+    "AccountID": "ACC00393",
+    "DateID": 1805,
+    "Amount": 8596.16,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001071",
+    "AccountID": "ACC00098",
+    "DateID": 1723,
+    "Amount": 5832.81,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001072",
+    "AccountID": "ACC00052",
+    "DateID": 1236,
+    "Amount": -570.56,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001073",
+    "AccountID": "ACC00064",
+    "DateID": 863,
+    "Amount": 7858.34,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001074",
+    "AccountID": "ACC00333",
+    "DateID": 1498,
+    "Amount": -191.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001075",
+    "AccountID": "ACC00441",
+    "DateID": 1507,
+    "Amount": -960.64,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001076",
+    "AccountID": "ACC00352",
+    "DateID": 138,
+    "Amount": 9375.4,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001077",
+    "AccountID": "ACC00442",
+    "DateID": 1754,
+    "Amount": 1668.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001078",
+    "AccountID": "ACC00036",
+    "DateID": 360,
+    "Amount": -849.75,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001079",
+    "AccountID": "ACC00313",
+    "DateID": 631,
+    "Amount": 9892.82,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001080",
+    "AccountID": "ACC00193",
+    "DateID": 1285,
+    "Amount": 12840.93,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001081",
+    "AccountID": "ACC00370",
+    "DateID": 728,
+    "Amount": -841.9,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001082",
+    "AccountID": "ACC00132",
+    "DateID": 1323,
+    "Amount": -614.13,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001083",
+    "AccountID": "ACC00045",
+    "DateID": 353,
+    "Amount": 14016.51,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001084",
+    "AccountID": "ACC00322",
+    "DateID": 1692,
+    "Amount": 12035.42,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001085",
+    "AccountID": "ACC00180",
+    "DateID": 1315,
+    "Amount": 13096.93,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001086",
+    "AccountID": "ACC00241",
+    "DateID": 1482,
+    "Amount": 1447.06,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001087",
+    "AccountID": "ACC00272",
+    "DateID": 631,
+    "Amount": 1841.2,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001088",
+    "AccountID": "ACC00106",
+    "DateID": 1013,
+    "Amount": 6761.62,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001089",
+    "AccountID": "ACC00105",
+    "DateID": 166,
+    "Amount": 8340.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001090",
+    "AccountID": "ACC00216",
+    "DateID": 234,
+    "Amount": 2618.0,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001091",
+    "AccountID": "ACC00074",
+    "DateID": 217,
+    "Amount": -283.06,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001092",
+    "AccountID": "ACC00162",
+    "DateID": 527,
+    "Amount": 2437.54,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001093",
+    "AccountID": "ACC00183",
+    "DateID": 897,
+    "Amount": 3569.27,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001094",
+    "AccountID": "ACC00025",
+    "DateID": 756,
+    "Amount": 10249.97,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001095",
+    "AccountID": "ACC00377",
+    "DateID": 531,
+    "Amount": 8789.05,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001096",
+    "AccountID": "ACC00047",
+    "DateID": 764,
+    "Amount": -2258.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001097",
+    "AccountID": "ACC00122",
+    "DateID": 513,
+    "Amount": 4391.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001098",
+    "AccountID": "ACC00029",
+    "DateID": 1134,
+    "Amount": 14648.21,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001099",
+    "AccountID": "ACC00221",
+    "DateID": 1023,
+    "Amount": 2792.24,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001100",
+    "AccountID": "ACC00275",
+    "DateID": 631,
+    "Amount": 13113.77,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001101",
+    "AccountID": "ACC00263",
+    "DateID": 1078,
+    "Amount": -2391.8,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001102",
+    "AccountID": "ACC00347",
+    "DateID": 1487,
+    "Amount": -1061.43,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001103",
+    "AccountID": "ACC00242",
+    "DateID": 1301,
+    "Amount": -2357.47,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001104",
+    "AccountID": "ACC00265",
+    "DateID": 692,
+    "Amount": 5016.17,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001105",
+    "AccountID": "ACC00149",
+    "DateID": 1523,
+    "Amount": 2387.25,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001106",
+    "AccountID": "ACC00465",
+    "DateID": 437,
+    "Amount": 11800.58,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001107",
+    "AccountID": "ACC00346",
+    "DateID": 407,
+    "Amount": 6483.25,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001108",
+    "AccountID": "ACC00098",
+    "DateID": 1102,
+    "Amount": 1647.51,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001109",
+    "AccountID": "ACC00337",
+    "DateID": 121,
+    "Amount": -1018.68,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001110",
+    "AccountID": "ACC00230",
+    "DateID": 309,
+    "Amount": 4987.76,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001111",
+    "AccountID": "ACC00416",
+    "DateID": 1024,
+    "Amount": 2685.48,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001112",
+    "AccountID": "ACC00002",
+    "DateID": 1509,
+    "Amount": 2961.4,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001113",
+    "AccountID": "ACC00280",
+    "DateID": 1097,
+    "Amount": 9693.0,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001114",
+    "AccountID": "ACC00417",
+    "DateID": 683,
+    "Amount": 7148.63,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001115",
+    "AccountID": "ACC00069",
+    "DateID": 1418,
+    "Amount": -2516.66,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001116",
+    "AccountID": "ACC00188",
+    "DateID": 376,
+    "Amount": 4395.27,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001117",
+    "AccountID": "ACC00350",
+    "DateID": 1756,
+    "Amount": 3905.21,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001118",
+    "AccountID": "ACC00324",
+    "DateID": 329,
+    "Amount": 8019.94,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001119",
+    "AccountID": "ACC00259",
+    "DateID": 1480,
+    "Amount": -1232.39,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001120",
+    "AccountID": "ACC00392",
+    "DateID": 726,
+    "Amount": 13206.18,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001121",
+    "AccountID": "ACC00267",
+    "DateID": 563,
+    "Amount": 471.61,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001122",
+    "AccountID": "ACC00418",
+    "DateID": 864,
+    "Amount": 3257.3,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001123",
+    "AccountID": "ACC00234",
+    "DateID": 1348,
+    "Amount": 2230.42,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001124",
+    "AccountID": "ACC00419",
+    "DateID": 68,
+    "Amount": 10196.28,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001125",
+    "AccountID": "ACC00467",
+    "DateID": 1785,
+    "Amount": 12697.11,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001126",
+    "AccountID": "ACC00229",
+    "DateID": 1704,
+    "Amount": 9854.5,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001127",
+    "AccountID": "ACC00436",
+    "DateID": 704,
+    "Amount": 9713.68,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001128",
+    "AccountID": "ACC00153",
+    "DateID": 1794,
+    "Amount": 6343.85,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001129",
+    "AccountID": "ACC00100",
+    "DateID": 1042,
+    "Amount": -1975.06,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001130",
+    "AccountID": "ACC00152",
+    "DateID": 1562,
+    "Amount": 7062.19,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001131",
+    "AccountID": "ACC00061",
+    "DateID": 1628,
+    "Amount": 5899.23,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001132",
+    "AccountID": "ACC00074",
+    "DateID": 731,
+    "Amount": 496.58,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001133",
+    "AccountID": "ACC00303",
+    "DateID": 29,
+    "Amount": -1494.65,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001134",
+    "AccountID": "ACC00249",
+    "DateID": 1601,
+    "Amount": 6256.12,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001135",
+    "AccountID": "ACC00144",
+    "DateID": 1249,
+    "Amount": 5258.33,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001136",
+    "AccountID": "ACC00367",
+    "DateID": 993,
+    "Amount": 12556.76,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001137",
+    "AccountID": "ACC00270",
+    "DateID": 1485,
+    "Amount": -634.14,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001138",
+    "AccountID": "ACC00235",
+    "DateID": 893,
+    "Amount": -40.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001139",
+    "AccountID": "ACC00147",
+    "DateID": 273,
+    "Amount": 10246.93,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001140",
+    "AccountID": "ACC00107",
+    "DateID": 250,
+    "Amount": -590.71,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001141",
+    "AccountID": "ACC00379",
+    "DateID": 206,
+    "Amount": 9686.29,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001142",
+    "AccountID": "ACC00114",
+    "DateID": 1439,
+    "Amount": 11357.13,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001143",
+    "AccountID": "ACC00491",
+    "DateID": 257,
+    "Amount": 14269.09,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001144",
+    "AccountID": "ACC00277",
+    "DateID": 159,
+    "Amount": 14834.07,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001145",
+    "AccountID": "ACC00189",
+    "DateID": 1112,
+    "Amount": 1041.92,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001146",
+    "AccountID": "ACC00091",
+    "DateID": 856,
+    "Amount": 13811.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001147",
+    "AccountID": "ACC00339",
+    "DateID": 799,
+    "Amount": 2464.94,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001148",
+    "AccountID": "ACC00340",
+    "DateID": 528,
+    "Amount": 10996.22,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001149",
+    "AccountID": "ACC00449",
+    "DateID": 471,
+    "Amount": 3802.26,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001150",
+    "AccountID": "ACC00061",
+    "DateID": 511,
+    "Amount": -1888.62,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001151",
+    "AccountID": "ACC00254",
+    "DateID": 1425,
+    "Amount": -193.42,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001152",
+    "AccountID": "ACC00065",
+    "DateID": 1739,
+    "Amount": 7315.96,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001153",
+    "AccountID": "ACC00006",
+    "DateID": 1607,
+    "Amount": -493.75,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001154",
+    "AccountID": "ACC00193",
+    "DateID": 1186,
+    "Amount": 1191.87,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001155",
+    "AccountID": "ACC00443",
+    "DateID": 1588,
+    "Amount": 11882.18,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001156",
+    "AccountID": "ACC00353",
+    "DateID": 1190,
+    "Amount": 10276.23,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001157",
+    "AccountID": "ACC00005",
+    "DateID": 1439,
+    "Amount": 2273.82,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001158",
+    "AccountID": "ACC00185",
+    "DateID": 938,
+    "Amount": 3714.0,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001159",
+    "AccountID": "ACC00016",
+    "DateID": 1532,
+    "Amount": 5994.12,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001160",
+    "AccountID": "ACC00171",
+    "DateID": 612,
+    "Amount": 9421.31,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001161",
+    "AccountID": "ACC00137",
+    "DateID": 555,
+    "Amount": 10656.32,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001162",
+    "AccountID": "ACC00476",
+    "DateID": 1154,
+    "Amount": -2116.19,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001163",
+    "AccountID": "ACC00169",
+    "DateID": 409,
+    "Amount": 6780.72,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001164",
+    "AccountID": "ACC00407",
+    "DateID": 6,
+    "Amount": -1743.02,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001165",
+    "AccountID": "ACC00014",
+    "DateID": 1541,
+    "Amount": 11254.59,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001166",
+    "AccountID": "ACC00443",
+    "DateID": 702,
+    "Amount": 3719.02,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001167",
+    "AccountID": "ACC00462",
+    "DateID": 995,
+    "Amount": 11185.23,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001168",
+    "AccountID": "ACC00187",
+    "DateID": 1320,
+    "Amount": -1667.25,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001169",
+    "AccountID": "ACC00248",
+    "DateID": 1697,
+    "Amount": 7800.56,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001170",
+    "AccountID": "ACC00428",
+    "DateID": 1622,
+    "Amount": 7209.59,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001171",
+    "AccountID": "ACC00071",
+    "DateID": 127,
+    "Amount": 13259.7,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001172",
+    "AccountID": "ACC00220",
+    "DateID": 622,
+    "Amount": -2989.54,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001173",
+    "AccountID": "ACC00219",
+    "DateID": 1729,
+    "Amount": 2155.16,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001174",
+    "AccountID": "ACC00068",
+    "DateID": 1032,
+    "Amount": -591.14,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001175",
+    "AccountID": "ACC00305",
+    "DateID": 622,
+    "Amount": -430.73,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001176",
+    "AccountID": "ACC00230",
+    "DateID": 943,
+    "Amount": -2906.03,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001177",
+    "AccountID": "ACC00464",
+    "DateID": 1526,
+    "Amount": 6123.61,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001178",
+    "AccountID": "ACC00420",
+    "DateID": 1064,
+    "Amount": 9737.77,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001179",
+    "AccountID": "ACC00133",
+    "DateID": 639,
+    "Amount": 9150.98,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001180",
+    "AccountID": "ACC00323",
+    "DateID": 1301,
+    "Amount": -288.7,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001181",
+    "AccountID": "ACC00480",
+    "DateID": 889,
+    "Amount": 10109.56,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001182",
+    "AccountID": "ACC00328",
+    "DateID": 1750,
+    "Amount": 12105.17,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001183",
+    "AccountID": "ACC00091",
+    "DateID": 1236,
+    "Amount": 2265.09,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001184",
+    "AccountID": "ACC00132",
+    "DateID": 395,
+    "Amount": 6684.26,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001185",
+    "AccountID": "ACC00481",
+    "DateID": 1315,
+    "Amount": -1489.19,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001186",
+    "AccountID": "ACC00135",
+    "DateID": 1667,
+    "Amount": -2436.55,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001187",
+    "AccountID": "ACC00449",
+    "DateID": 459,
+    "Amount": 11550.99,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001188",
+    "AccountID": "ACC00038",
+    "DateID": 639,
+    "Amount": 10898.67,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001189",
+    "AccountID": "ACC00049",
+    "DateID": 1428,
+    "Amount": 8493.8,
+    "TransactionType": "Payment"
+  },
+  {
+    "TransactionID": "TRANS001190",
+    "AccountID": "ACC00107",
+    "DateID": 1238,
+    "Amount": 9913.27,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001191",
+    "AccountID": "ACC00061",
+    "DateID": 1473,
+    "Amount": 7870.51,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001192",
+    "AccountID": "ACC00261",
+    "DateID": 672,
+    "Amount": 419.82,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001193",
+    "AccountID": "ACC00049",
+    "DateID": 1448,
+    "Amount": 6813.27,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001194",
+    "AccountID": "ACC00071",
+    "DateID": 1430,
+    "Amount": 2017.62,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001195",
+    "AccountID": "ACC00300",
+    "DateID": 389,
+    "Amount": 10781.66,
+    "TransactionType": "Withdrawal"
+  },
+  {
+    "TransactionID": "TRANS001196",
+    "AccountID": "ACC00063",
+    "DateID": 1600,
+    "Amount": 6947.39,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001197",
+    "AccountID": "ACC00291",
+    "DateID": 1718,
+    "Amount": -1852.93,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001198",
+    "AccountID": "ACC00268",
+    "DateID": 347,
+    "Amount": 4310.62,
+    "TransactionType": "Transfer"
+  },
+  {
+    "TransactionID": "TRANS001199",
+    "AccountID": "ACC00192",
+    "DateID": 1569,
+    "Amount": 5890.69,
+    "TransactionType": "Deposit"
+  },
+  {
+    "TransactionID": "TRANS001200",
+    "AccountID": "ACC00297",
+    "DateID": 1309,
+    "Amount": 4991.92,
+    "TransactionType": "Deposit"
+  }
+]
